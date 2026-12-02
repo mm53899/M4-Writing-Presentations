@@ -443,6 +443,54 @@ sup.bn{font-size:.62em; color:var(--blue); font-weight:bold; font-family:Arial, 
 
 /* items beside a floated photo use only the width left next to it (long blanks no longer drop below the photo) */
 .exwrap.clearfix > .qitem{display:flow-root;}
+
+/* ===== Page 78 quiz: adverbs of frequency (one sentence at a time) ===== */
+.qz-card{background:var(--paper); border:1px solid #e4dcc4; border-radius:8px; padding:20px 24px 18px; margin:10px 0 26px; box-shadow:0 2px 6px rgba(0,0,0,.08); font-family:Arial, Helvetica, sans-serif; clear:both;}
+.qz-top{display:flex; justify-content:space-between; align-items:center; font-size:13px; font-weight:bold; color:var(--navy);}
+.qz-dots{display:flex; gap:6px; margin:10px 0 18px;}
+.qz-dot{flex:1; height:8px; border-radius:4px; background:#e4dcc4;}
+.qz-dot.cur{background:var(--gold);}
+.qz-dot.ok{background:#2e8b57;}
+.qz-dot.bad{background:var(--red);}
+.qz-advrow{display:flex; align-items:center; gap:10px; margin-bottom:14px; font-size:14px; color:#555;}
+.qz-chip{display:inline-block; background:var(--purple); color:#fff; font-weight:bold; font-size:1.25em; padding:3px 16px; border-radius:16px; letter-spacing:.2px;}
+.qz-sent{font-family:Georgia, 'Times New Roman', serif; font-size:1.55em; line-height:2.1; margin:4px 0 10px; user-select:none; -webkit-user-select:none;}
+.qz-gap{display:inline-block; width:22px; height:1.5em; padding:0; margin:0; border:none; border-radius:5px; background:transparent; cursor:pointer; vertical-align:middle; position:relative; font-family:Arial, sans-serif; color:transparent; font-size:.8em; line-height:1.5em; text-align:center;}
+.qz-gap::before{content:""; position:absolute; left:50%; top:22%; bottom:22%; border-left:2px dotted #c9bc94;}
+.qz-gap:hover, .qz-gap:focus-visible{background:#f6e7b4; color:var(--maroon); outline:none;}
+.qz-gap:hover::before, .qz-gap:focus-visible::before{display:none;}
+.qz-gap:hover::after, .qz-gap:focus-visible::after{content:"+"; font-weight:bold;}
+.qz-sent.done .qz-gap{display:none;}
+.qz-ins{display:inline-block; font-weight:bold; padding:0 10px; margin:0 3px; border-radius:6px; font-style:normal;}
+.qz-ins.ok{background:#d9f0e2; color:#1e6b41; box-shadow:0 0 0 2px #2e8b57 inset;}
+.qz-ins.bad{background:#f8dcd8; color:var(--red); box-shadow:0 0 0 2px var(--red) inset; text-decoration:line-through; text-decoration-thickness:2px;}
+.qz-ins.fix{background:#d9f0e2; color:#1e6b41; box-shadow:0 0 0 2px #2e8b57 inset;}
+.qz-fix{font-family:Georgia, 'Times New Roman', serif; font-size:1.25em; line-height:1.9; margin:0 0 8px; color:#1e6b41;}
+.qz-msg{min-height:3.2em; font-size:15px; line-height:1.45; margin:6px 0 4px;}
+.qz-msg b.ok{color:#1e6b41;} .qz-msg b.bad{color:var(--red);}
+.qz-actions{display:flex; justify-content:flex-end; gap:10px; margin-top:6px;}
+.qz-btn{font-family:Arial, sans-serif; background:var(--navy); color:#fff; border:none; padding:9px 22px; border-radius:18px; font-size:14px; cursor:pointer; font-weight:bold;}
+.qz-btn:hover{background:var(--purple);}
+.qz-btn[hidden], .qz-card[hidden], .qz-start[hidden]{display:none;}
+.qz-btn2{background:#fff; color:var(--navy); border:2px solid var(--navy); padding:7px 20px;}
+.qz-btn2:hover{background:#eee9df; color:var(--navy);}
+.qz-startrow{margin:6px 0 26px;}
+.qz-start{font-family:Arial, sans-serif; background:var(--purple); color:#fff; border:none; padding:14px 34px; border-radius:28px; font-size:18px; font-weight:bold; cursor:pointer; box-shadow:0 3px 8px rgba(0,0,0,.2);}
+.qz-start:hover{background:var(--maroon);}
+.qz-x{font-family:Arial, sans-serif; background:transparent; border:1px solid #c9bc94; color:#7a6a3a; border-radius:12px; padding:2px 10px; margin-left:12px; font-size:12px; cursor:pointer; font-weight:bold;}
+.qz-x:hover{background:#f0e6d2;}
+.qz-score{text-align:center; margin:4px 0 14px;}
+.qz-score .big{font-size:3em; font-weight:bold; color:var(--maroon); line-height:1.1;}
+.qz-score .sub{font-size:15px; color:#555;}
+.qz-list{list-style:none; margin:0 0 12px; padding:0; font-size:15px;}
+.qz-list li{display:flex; gap:10px; padding:7px 4px; border-bottom:1px solid #eee3c8; align-items:baseline;}
+.qz-list .mk{flex:0 0 22px; font-weight:bold;}
+.qz-list .mk.ok{color:#2e8b57;} .qz-list .mk.bad{color:var(--red);}
+.qz-list .tx{font-family:Georgia, 'Times New Roman', serif; font-size:1.05em;}
+.qz-list .tx b{background:#f1e3ff; color:var(--purple); padding:0 5px; border-radius:4px;}
+@keyframes qz-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.qz-sent.shake{animation:qz-shake .3s;}
+@media (max-width:640px){ .qz-card{padding:16px 14px;} .qz-sent{font-size:1.3em;} }
 </style>
 </head>
 <body>
@@ -808,6 +856,14 @@ sup.bn{font-size:.62em; color:var(--blue); font-weight:bold; font-family:Arial, 
 <div class="qitem"><span class="num">8.</span> In some countries, birthdays are not special days. (usually)<br>
 <span class="blank-ph long">&nbsp;</span><span class="ans-ph">In some countries, birthdays are not <i>usually</i> special days.</span></div>
 <div class="btnrow"><button class="showbtn" data-group="p78" onclick="stepReveal(['ex-prac7'], this, 'p78')">Show Answers</button></div>
+</div>
+
+<!-- ======================= QUIZ: Adverbs of Frequency (p. 75 rules) ======================= -->
+<div id="quiz78">
+  <div class="practice-tag">QUIZ</div><span class="practice-title">Adverbs of Frequency</span>
+  <p class="instr">Place the adverb in the correct place in the sentence. Click the gap where it belongs.</p>
+  <div class="qz-startrow"><button type="button" class="qz-start" id="qzStart">&#9654; Start Quiz</button></div>
+  <div class="qz-card" id="qzCard" aria-live="polite" hidden></div>
 </div>
 
 <img class="pagephoto" style="width:80%; max-width:520px;" src="media/p78_dragons.jpg" alt="Two colorful dragon figures at a New Year celebration">
@@ -1402,6 +1458,213 @@ document.getElementById('lockInput').addEventListener('keydown', e=>{ if(e.key =
 document.querySelectorAll('.showbtn[data-group]').forEach(b=>{
   if(!isUnlocked(b.getAttribute('data-group'))) b.classList.add('locked');
 });
+</script>
+
+<script>
+/* ===== Page 78 quiz: adverbs of frequency =====
+   Pool of 30 sentences; every round shows 10. Round 1 is a random, balanced draw from the whole pool
+   (different on every page load). Later rounds mix NEW_PER_ROUND sentences not seen before with sentences from earlier rounds
+   (sentences answered wrongly are brought back first). Once every sentence has been seen,
+   rounds are a random mix of the whole pool.
+   Item fields: w = words (no end punctuation), p = end punctuation, adv = adverb to place,
+   ok = allowed gap numbers (0 = before the first word ... w.length = after the last word),
+   keep = true if the first word keeps its capital letter (I, names) when the adverb goes first,
+   cat = pv (positive+verb) | pb (positive+be) | nv (negative+verb) | nb (negative+be),
+   rule = reminder shown after the answer. Edit the list to change the quiz. */
+(function(){
+  const ROUND_SIZE = 10, NEW_PER_ROUND = 7, MAX_REPEATED_MISSES = 4;
+  const RULE_V   = 'Positive statement with a verb: put the adverb <b>before the verb</b>.';
+  const RULE_NV  = RULE_V + ' <i>Never</i> is already negative, so do not use <i>not</i> with it.';
+  const RULE_BE  = 'Positive statement with <i>be</i>: put the adverb <b>after the verb be</b>.';
+  const RULE_NEG = 'Negative statement: put <i>always</i>, <i>usually</i>, and <i>often</i> <b>after not</b>.';
+  const RULE_NEG_SOME = 'Negative statement: put <i>sometimes</i> <b>at the beginning</b>.';
+  const RULE_SOME_V  = '<i>Sometimes</i> can go <b>before the verb</b>, <b>at the beginning</b>, or <b>at the end</b> of a positive statement.';
+  const RULE_SOME_BE = '<i>Sometimes</i> can go <b>after be</b>, <b>at the beginning</b>, or <b>at the end</b> of a positive statement.';
+  const ITEMS = [
+    /* ---- original 10 (round 1) ---- */
+    { cat:'pv', w:['My','teacher','gives','us','homework','on','Fridays'], p:'.', adv:'always',    ok:[2],     keep:false, rule:RULE_V },
+    { cat:'pb', w:['Our','classroom','is','cold','in','winter'],           p:'.', adv:'usually',   ok:[3],     keep:false, rule:RULE_BE },
+    { cat:'nv', w:['Maria','does','not','eat','breakfast','at','home'],    p:'.', adv:'usually',   ok:[3],     keep:true,  rule:RULE_NEG },
+    { cat:'pv', w:['Tom','drinks','coffee','after','dinner'],              p:'.', adv:'never',     ok:[1],     keep:true,  rule:RULE_NV },
+    { cat:'nb', w:['The','bus','is','not','on','time'],                    p:'.', adv:'always',    ok:[4],     keep:false, rule:RULE_NEG },
+    { cat:'pb', w:['I','am','tired','on','Monday','mornings'],             p:'.', adv:'always',    ok:[2],     keep:true,  rule:RULE_BE },
+    { cat:'pv', w:['Nadia','walks','to','school'],                         p:'.', adv:'sometimes', ok:[0,1,4], keep:true,  rule:RULE_SOME_V },
+    { cat:'nv', w:['Sam','and','Rita','do','not','eat','lunch','together'],p:'.', adv:'often',     ok:[5],     keep:true,  rule:RULE_NEG },
+    { cat:'nv', w:['My','father','does','not','cook','dinner'],            p:'.', adv:'sometimes', ok:[0],     keep:false, rule:RULE_NEG_SOME },
+    { cat:'nb', w:['Our','neighbors','are','not','noisy','at','night'],    p:'.', adv:'often',     ok:[4],     keep:false, rule:RULE_NEG },
+    /* ---- 20 new sentences ---- */
+    { cat:'pv', w:['We','eat','dinner','together','on','Sundays'],        p:'.', adv:'usually',   ok:[1],     keep:false, rule:RULE_V },
+    { cat:'pv', w:['My','brother','plays','video','games','after','school'],p:'.',adv:'often',     ok:[2],     keep:false, rule:RULE_V },
+    { cat:'pv', w:['Lena','visits','her','grandmother','on','weekends'],   p:'.', adv:'always',    ok:[1],     keep:true,  rule:RULE_V },
+    { cat:'pv', w:['They','go','to','the','beach','in','winter'],          p:'.', adv:'never',     ok:[1],     keep:false, rule:RULE_NV },
+    { cat:'pv', w:['Kim','studies','in','the','library','at','night'],     p:'.', adv:'sometimes', ok:[0,1,7], keep:true,  rule:RULE_SOME_V },
+    { cat:'pb', w:['The','park','is','crowded','on','Saturdays'],          p:'.', adv:'often',     ok:[3],     keep:false, rule:RULE_BE },
+    { cat:'pb', w:['My','parents','are','at','home','in','the','evening'], p:'.', adv:'usually',   ok:[3],     keep:false, rule:RULE_BE },
+    { cat:'pb', w:['Ana','is','late','for','work'],                        p:'.', adv:'never',     ok:[2],     keep:true,  rule:RULE_BE + ' <i>Never</i> is already negative, so do not use <i>not</i> with it.' },
+    { cat:'pb', w:['The','cafeteria','is','busy','at','lunchtime'],        p:'.', adv:'always',    ok:[3],     keep:false, rule:RULE_BE },
+    { cat:'pb', w:['My','cousin','is','happy','on','Mondays'],             p:'.', adv:'sometimes', ok:[0,3,6], keep:false, rule:RULE_SOME_BE },
+    { cat:'nv', w:['Pablo','does','not','drink','tea','in','the','morning'],p:'.',adv:'often',     ok:[3],     keep:true,  rule:RULE_NEG },
+    { cat:'nv', w:['My','sisters','do','not','watch','TV','on','weekdays'],p:'.', adv:'usually',   ok:[4],     keep:false, rule:RULE_NEG },
+    { cat:'nv', w:['The','store','does','not','close','early'],            p:'.', adv:'always',    ok:[4],     keep:false, rule:RULE_NEG },
+    { cat:'nv', w:['Our','boss','does','not','work','on','holidays'],      p:'.', adv:'sometimes', ok:[0],     keep:false, rule:RULE_NEG_SOME },
+    { cat:'nv', w:['Students','do','not','take','the','bus','to','school'],p:'.', adv:'always',    ok:[3],     keep:false, rule:RULE_NEG },
+    { cat:'nb', w:['The','teachers','are','not','busy','on','Fridays'],    p:'.', adv:'usually',   ok:[4],     keep:false, rule:RULE_NEG },
+    { cat:'nb', w:['My','phone','is','not','charged','in','the','morning'],p:'.', adv:'always',    ok:[4],     keep:false, rule:RULE_NEG },
+    { cat:'nb', w:['The','restaurant','is','not','open','on','Mondays'],   p:'.', adv:'often',     ok:[4],     keep:false, rule:RULE_NEG },
+    { cat:'nb', w:['Dan','and','Eva','are','not','at','the','gym','on','Sundays'],p:'.',adv:'usually',ok:[5],   keep:true,  rule:RULE_NEG },
+    { cat:'nb', w:['The','weather','is','not','warm','in','March'],        p:'.', adv:'sometimes', ok:[0],     keep:false, rule:RULE_NEG_SOME }
+  ];
+
+  const card = document.getElementById('qzCard');
+  const startBtn = document.getElementById('qzStart');
+  if(!card || !startBtn) return;
+
+  const seen = new Set();     // item numbers shown in completed rounds
+  const missed = new Set();   // item numbers answered wrongly the last time they were shown
+  let doneRounds = 0;
+  let cur = [], curIds = [], newCount = 0, idx = 0, score = 0, results = [];
+
+  const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); const t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+
+  /* ---------- choose the 10 sentences for the next round ---------- */
+  function balanced(ids){
+    const c = {pv:0,pb:0,nv:0,nb:0};
+    ids.forEach(i => c[ITEMS[i].cat]++);
+    return c.pv>=2 && c.pb>=2 && c.nv>=2 && c.nb>=2;
+  }
+  function pickRound(){
+    const all = ITEMS.map((_,i)=>i);
+    const unseen = all.filter(i => !seen.has(i));
+    const old = all.filter(i => seen.has(i));
+    let ids = [], fresh = 0;
+    for(let t = 0; t < 60; t++){
+      const nNew = Math.min(unseen.length, NEW_PER_ROUND);
+      const fromNew = shuffle(unseen.slice()).slice(0, nNew);
+      const need = ROUND_SIZE - nNew;
+      const again = shuffle(old.filter(i => missed.has(i))).slice(0, Math.min(need, MAX_REPEATED_MISSES));
+      const rest = shuffle(old.filter(i => again.indexOf(i) === -1)).slice(0, need - again.length);
+      ids = fromNew.concat(again, rest);
+      fresh = fromNew.length;
+      if(ids.length < ROUND_SIZE){            // not enough old ones: top up with more new ones
+        const more = shuffle(unseen.filter(i => ids.indexOf(i) === -1)).slice(0, ROUND_SIZE - ids.length);
+        ids = ids.concat(more); fresh += more.length;
+      }
+      if(balanced(ids)) break;
+    }
+    return { ids: shuffle(ids.slice()), fresh: fresh };
+  }
+
+  /* ---------- sentence building ---------- */
+  function sentenceHTML(it, g, cls){
+    const words = it.w.slice(), n = words.length;
+    let adv = it.adv;
+    if(g === 0){ adv = cap(adv); if(!it.keep) words[0] = words[0].charAt(0).toLowerCase() + words[0].slice(1); }
+    const chip = '<span class="qz-ins ' + cls + '">' + esc(adv) + '</span>';
+    const out = [];
+    for(let i = 0; i < n; i++){ if(i === g) out.push(chip); out.push(esc(words[i])); }
+    if(g === n) out.push(chip);
+    return out.join(' ') + esc(it.p);
+  }
+
+  function dots(){
+    let h = '<div class="qz-dots">';
+    for(let i = 0; i < cur.length; i++){
+      const c = results[i] ? (results[i].correct ? 'ok' : 'bad') : (i === idx ? 'cur' : '');
+      h += '<div class="qz-dot ' + c + '"></div>';
+    }
+    return h + '</div>';
+  }
+
+  /* ---------- screens ---------- */
+  function showQuestion(){
+    const it = cur[idx];
+    let h = '<div class="qz-top"><span>Round ' + (doneRounds+1) + ' · Question ' + (idx+1) + ' of ' + cur.length + '</span>' +
+            '<span><span id="qzScore">Score: ' + score + '</span><button type="button" class="qz-x" id="qzClose">✕ Close</button></span></div>' + dots();
+    h += '<div class="qz-advrow">Adverb: <span class="qz-chip">' + esc(it.adv) + '</span></div>';
+    h += '<div class="qz-sent" id="qzSent">';
+    for(let i = 0; i <= it.w.length; i++){
+      h += '<button type="button" class="qz-gap" data-g="' + i + '" aria-label="Place ' + esc(it.adv) + ' here"></button>';
+      if(i < it.w.length) h += '<span class="qz-w">' + esc(it.w[i]) + '</span>';
+    }
+    h += esc(it.p) + '</div>';
+    h += '<div class="qz-msg" id="qzMsg">Click the gap where <b>' + esc(it.adv) + '</b> belongs.</div>';
+    h += '<div class="qz-actions"><button type="button" class="qz-btn" id="qzNext" hidden>' + (idx === cur.length-1 ? 'See results' : 'Next →') + '</button></div>';
+    card.innerHTML = h;
+    card.querySelectorAll('.qz-gap').forEach(b => b.addEventListener('click', () => answer(parseInt(b.dataset.g, 10))));
+    document.getElementById('qzNext').addEventListener('click', next);
+    document.getElementById('qzClose').addEventListener('click', closeQuiz);
+  }
+
+  function answer(g){
+    const it = cur[idx];
+    const correct = it.ok.indexOf(g) !== -1;
+    if(correct) score++;
+    results[idx] = { correct: correct, g: g };
+    const sent = document.getElementById('qzSent');
+    sent.classList.add('done');
+    sent.innerHTML = sentenceHTML(it, g, correct ? 'ok' : 'bad');
+    let msg;
+    if(correct){
+      msg = '<b class="ok">✓ Correct!</b> ' + it.rule;
+    } else {
+      msg = '<b class="bad">✗ Not quite.</b> ' + it.rule + '<div class="qz-fix">' + sentenceHTML(it, it.ok[0], 'fix') + '</div>';
+    }
+    document.getElementById('qzMsg').innerHTML = msg;
+    card.querySelector('.qz-dots').outerHTML = dots();
+    document.getElementById('qzScore').textContent = 'Score: ' + score;
+    const nb = document.getElementById('qzNext');
+    nb.hidden = false; nb.focus();
+  }
+
+  function next(){
+    idx++;
+    if(idx >= cur.length) showResults(); else showQuestion();
+  }
+
+  function showResults(){
+    // remember what was seen / missed so the next round can mix new and old sentences
+    curIds.forEach((id, i) => { seen.add(id); if(results[i].correct) missed.delete(id); else missed.add(id); });
+    doneRounds++;
+    const pct = score / cur.length;
+    const note = pct === 1 ? 'Perfect! Great work.' : pct >= .8 ? 'Very good!' : pct >= .6 ? 'Good effort. Review the rules and try again.' : 'Review the rules on pages 75–77 and try again.';
+    const mixNote = (doneRounds > 1 && newCount < cur.length) ? (newCount + ' new sentence' + (newCount === 1 ? '' : 's') + ' and ' + (cur.length - newCount) + ' from earlier rounds') : '';
+    let h = '<div class="qz-score"><div class="big">' + score + ' / ' + cur.length + '</div><div class="sub">Round ' + doneRounds + ' · ' + note + '</div>' +
+            (mixNote ? '<div class="sub">' + mixNote + '</div>' : '') + '</div><ul class="qz-list">';
+    cur.forEach((it, i) => {
+      const r = results[i];
+      const html = sentenceHTML(it, r.correct ? r.g : it.ok[0], 'fix').replace(/<span class="qz-ins fix">([^<]*)<\/span>/, '<b>$1</b>');
+      h += '<li><span class="mk ' + (r.correct ? 'ok' : 'bad') + '">' + (r.correct ? '✓' : '✗') + '</span><span class="tx">' + (i+1) + '. ' + html + '</span></li>';
+    });
+    h += '</ul><div class="qz-actions"><button type="button" class="qz-btn qz-btn2" id="qzDone">Close</button><button type="button" class="qz-btn" id="qzAgain">Test again</button></div>';
+    card.innerHTML = h;
+    document.getElementById('qzAgain').addEventListener('click', startRound);
+    document.getElementById('qzDone').addEventListener('click', closeQuiz);
+  }
+
+  /* ---------- open / close ---------- */
+  function startRound(){
+    const pick = pickRound();
+    curIds = pick.ids; newCount = pick.fresh;
+    cur = curIds.map(i => ITEMS[i]);
+    idx = 0; score = 0; results = [];
+    showQuestion();
+  }
+  function openQuiz(){
+    startBtn.hidden = true;
+    card.hidden = false;
+    startRound();
+    card.scrollIntoView({block:'nearest', behavior:'smooth'});
+  }
+  function closeQuiz(){
+    card.hidden = true;
+    card.innerHTML = '';
+    startBtn.hidden = false;
+    startBtn.textContent = doneRounds ? '▶ Start the quiz again' : '▶ Start Quiz';
+  }
+  startBtn.addEventListener('click', openQuiz);
+})();
 </script>
 
 </body>
