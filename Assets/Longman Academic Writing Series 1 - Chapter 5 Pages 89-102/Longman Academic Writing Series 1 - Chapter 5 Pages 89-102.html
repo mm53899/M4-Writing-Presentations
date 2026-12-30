@@ -1,0 +1,1545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longman Academic Writing 1 — Chapter 5: Your Hometown (pp. 89–102)</title>
+<style>
+:root{
+  --maroon:#7a1f2b;
+  --gold:#e8c25a;
+  --navy:#1d3557;
+  --purple:#5b2a86;
+  --red:#c0392b;
+  --blue:#1d4f91;
+  --paper:#fffdf8;
+  --ink:#232323;
+}
+*{box-sizing:border-box;}
+html{font-size:16px;}
+body{
+  font-family:Georgia, 'Times New Roman', serif;
+  color:var(--ink);
+  background:#eee9df;
+  width:100%; max-width:calc(50vw + 450px); margin:0 auto;
+  padding:78px 24px 80px;
+  line-height:1.5;
+}
+h1,h2,h3,h4{font-family:Arial, Helvetica, sans-serif;}
+
+/* ===== Top nav (narrow, single row, own scroll) ===== */
+#topnav{
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  background:var(--maroon); color:#fff;
+  display:flex; align-items:center; gap:2px;
+  padding:5px 14px; font-family:Arial, Helvetica, sans-serif;
+  box-shadow:0 2px 6px rgba(0,0,0,.25);
+  height:32px; overflow-x:auto; overflow-y:hidden; white-space:nowrap;
+}
+#topnav .brand{font-weight:bold; margin-right:12px; font-size:12px; white-space:nowrap;}
+#topnav a.navlink{
+  color:#fff; text-decoration:none; font-size:11.5px; padding:4px 8px;
+  border-radius:4px; white-space:nowrap;
+}
+#topnav a.navlink:hover{background:rgba(255,255,255,.18);}
+#pagenav{
+  position:fixed; top:32px; left:0; right:0; z-index:99;
+  background:var(--gold); padding:5px 16px; font-family:Arial, Helvetica, sans-serif;
+  display:flex; flex-wrap:wrap; gap:6px; align-items:center;
+  box-shadow:0 2px 4px rgba(0,0,0,.15);
+}
+#pagenav span.lbl{font-size:11px; font-weight:bold; color:#5a4200; margin-right:4px;}
+#pagenav a{
+  color:#5a4200; text-decoration:none; font-size:12px; font-weight:bold;
+  border:1px solid #b9922a; border-radius:3px; padding:2px 8px; background:#fff8e8;
+}
+#pagenav a:hover{background:#5a4200; color:#fff;}
+#pagenav a.active{background:var(--maroon); color:#fff; border-color:var(--maroon); box-shadow:0 0 0 2px #fff inset;}
+
+/* ===== Zoom + vocab controls ===== */
+#leftctrl{
+  position:fixed; left:10px; top:78px; z-index:98;
+  display:flex; flex-direction:column; gap:6px; align-items:center;
+  font-family:Arial, Helvetica, sans-serif;
+}
+#leftctrl button{
+  width:40px; height:34px; border-radius:6px; border:1px solid var(--maroon);
+  background:#fff; color:var(--maroon); font-weight:bold; font-size:15px; cursor:pointer;
+}
+#leftctrl button:hover{background:var(--maroon); color:#fff;}
+#zoomlabel{font-size:10.5px; background:#fff; border:1px solid #ccc; border-radius:4px; padding:2px 4px; color:#444;}
+#vocabbtn{
+  width:40px; height:36px; border-radius:6px; border:1px solid var(--purple);
+  background:var(--purple); color:#fff; font-weight:bold; font-size:17px; cursor:pointer;
+  line-height:1; padding:4px 2px; margin-top:4px;
+}
+#vocabbtn:hover{background:#40195c;}
+
+/* ===== Highlighter / Eraser controls ===== */
+#markctl{display:flex; flex-direction:column; gap:6px; margin-top:10px; align-items:center;}
+#markctl .divider{height:1px; width:32px; background:rgba(0,0,0,.2);}
+.mark-btn{
+  width:40px; height:36px; border-radius:6px; border:1px solid #b9922a;
+  font-size:16px; font-weight:bold; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+}
+#highlightBtn{background:#fff3a0; color:#5a4a00;}
+#highlightBtn:hover{background:#ffe066;}
+#highlightBtn.active{box-shadow:0 0 0 3px var(--maroon);}
+#eraserBtn{background:#e8e8e8; color:#444; border-color:#999;}
+#eraserBtn:hover{background:#d0d0d0;}
+#eraserBtn.active{box-shadow:0 0 0 3px var(--maroon);}
+
+mark.user-highlight{background:#fff59d; padding:0 1px; border-radius:2px;}
+body.erase-mode mark.user-highlight{cursor:pointer;}
+body.highlight-mode{cursor:text;}
+
+/* ===== Zoomable content wrapper ===== */
+#content{transform-origin: top left;}
+#doctitle{font-family:Arial, Helvetica, sans-serif; color:var(--navy); text-align:center; font-weight:bold; font-size:1.4em; line-height:1.45; margin:0 0 22px;}
+
+/* ===== Section headers matching textbook bars ===== */
+.sec-header{
+  background:linear-gradient(180deg, var(--maroon) 0%, var(--maroon) 70%, var(--gold) 70%, var(--gold) 100%);
+  color:#fff; font-family:Arial, Helvetica, sans-serif; font-weight:bold;
+  font-size:1.35em; padding:8px 14px 12px; margin:34px 0 18px; border-radius:2px;
+  clear:both;
+}
+.sub-header{
+  color:var(--maroon); font-family:Arial, Helvetica, sans-serif; font-weight:bold;
+  font-size:1.15em; border-bottom:2px solid var(--gold); padding-bottom:4px; margin:26px 0 12px;
+}
+h4.minor-header{
+  font-family:Arial, Helvetica, sans-serif; color:var(--maroon); font-size:1.02em; margin:20px 0 8px;
+  clear:both;
+}
+.page-anchor{position:relative; top:-92px; visibility:hidden; height:0;}
+.page-divider{border:none; border-top:2px dashed #b9ab7d; margin:36px 0 14px; position:relative; clear:both;}
+.page-divider span{position:absolute; top:-10px; left:50%; transform:translateX(-50%); background:#eee9df; padding:0 14px; font-family:Arial, sans-serif; font-size:11px; color:#8a6d2e; font-weight:bold; letter-spacing:.5px;}
+
+p{margin:0 0 14px;}
+.model-box{
+  border:6px solid #9aa5b1; border-top:22px solid #9aa5b1; background:#fff;
+  padding:20px 26px; margin:14px 0 18px; box-shadow:4px 6px 10px rgba(0,0,0,.18); position:relative;
+  clear:both;
+}
+.model-box::before{
+  content:"1 . . . . . 1 . . . . . 2 . . . . . 3 . . . . . 4 . . . . . 5 . . . . . 6";
+  position:absolute; top:-20px; left:6px; right:6px; font-family:monospace; font-size:11px;
+  color:#e8e2d0; letter-spacing:1px; overflow:hidden; white-space:nowrap;
+}
+.model-title{font-weight:bold; text-align:center; font-size:1.15em; margin-bottom:14px; font-family:Arial, sans-serif;}
+.model-box p{text-align:justify;}
+
+.qmodel{margin:14px 0 22px;}
+.qitem{margin:0 0 12px;}
+.qitem .num{font-weight:bold; margin-right:4px;}
+.blank-ph{display:inline-block; min-width:150px; border-bottom:1px solid #333; vertical-align:-3px; margin:0 3px;}
+.blank-ph.short{min-width:70px;}
+.blank-ph.hidden{display:none;}
+.ans-ph{display:none; color:var(--red); font-weight:bold;}
+.ans-ph.model-style{color:var(--blue);}
+.ans-ph.shown{display:inline;}
+.given-text{color:var(--blue); font-weight:bold;}
+
+.btnrow{display:flex; justify-content:flex-end; margin:6px 0 4px; clear:both;}
+.showbtn{
+  font-family:Arial, sans-serif; background:var(--navy); color:#fff; border:none;
+  padding:7px 16px; border-radius:16px; font-size:12.5px; cursor:pointer; font-weight:bold;
+}
+.showbtn:hover{background:var(--purple);}
+.showbtn.locked{background:#8a8a8a;}
+.showbtn.locked::after{content:" \1F512";}
+
+/* ===== Answer-lock popup ===== */
+#lockInput{
+  font-family:Arial, sans-serif; font-size:16px; padding:8px 12px; flex:1;
+  border:1px solid #bbb; border-radius:8px;
+}
+#lockModal .lock-go{
+  font-family:Arial, sans-serif; background:var(--navy); color:#fff; border:none;
+  padding:9px 18px; border-radius:16px; font-size:14px; cursor:pointer; font-weight:bold;
+}
+#lockModal .lock-go:hover{background:var(--purple);}
+#lockMsg{color:var(--red); font-size:.9em; min-height:1.2em; margin:8px 0 0;}
+
+.pagephoto{max-width:340px; width:60%; display:block; margin:10px auto 16px; border-radius:2px; box-shadow:3px 4px 8px rgba(0,0,0,.25);}
+.pagephoto.right{float:right; margin:0 0 12px 18px; width:40%;}
+.pagephoto.small{width:42%;}
+.clearfix::after{content:""; display:table; clear:both;}
+.photofig{width:220px; margin:0 0 12px 18px;}
+.photofig.right{float:right;}
+.photofig img{width:100%; display:block; border-radius:2px; box-shadow:3px 4px 8px rgba(0,0,0,.25);}
+.photofig p{text-align:center; font-style:italic; font-size:.85em; margin:4px 0 0;}
+
+.practice-tag{
+  display:inline-block; background:var(--purple); color:#fff; font-family:Arial, sans-serif;
+  font-weight:bold; font-size:12px; padding:4px 10px; border-radius:2px; margin:26px 0 8px;
+}
+.practice-title{font-family:Arial, sans-serif; font-weight:bold; color:var(--purple); font-size:1.08em; margin:0 0 10px; display:inline-block; margin-left:8px;}
+.instr{font-weight:bold; margin-bottom:14px;}
+.parlabel{color:var(--maroon); font-weight:bold; font-variant:small-caps; font-size:1.05em; margin:18px 0 6px; clear:both;}
+
+.exwrap{border-left:3px solid #e4dcc4; padding-left:14px; margin:10px 0 22px;}
+.topicdiagram{
+  background:#f4f0e4; border:1px dashed #b9ab7d; padding:14px 18px; margin:10px 0 16px; font-family:Arial, sans-serif;
+}
+.td-labels{font-size:11px; color:var(--navy); font-weight:bold;}
+.td-sentence{font-size:1.05em; margin-top:4px;}
+.td-sentence .topic-part{border-bottom:2px solid var(--purple);}
+.td-sentence .ctrl-part{border-bottom:2px solid var(--maroon);}
+.sentmark.shown .topic-part{border:2px solid var(--red); border-radius:14px; padding:0 6px; color:var(--red); font-weight:bold;}
+.sentmark.shown .ctrl-part{border-bottom:2px solid var(--red); font-weight:bold; color:var(--red);}
+.given-mark .topic-part{border:2px solid var(--blue); border-radius:14px; padding:0 6px;}
+.given-mark .ctrl-part{border-bottom:2px solid var(--blue); font-weight:bold;}
+
+/* ===== Subject / Verb marking (circle subject, underline verb, S/V label above) ===== */
+.svhost{line-height:2.6; padding-top:.6em; display:block;}
+.sentnum{color:var(--blue); font-weight:bold; font-size:.72em; vertical-align:top; margin-right:1px;}
+.svmark.shown .subj-part, .svmark.shown .verb-part, .given-sv .subj-part, .given-sv .verb-part{position:relative; display:inline-block; line-height:1.15; vertical-align:-2px;}
+.svmark.shown .subj-part{border:2px solid var(--red); border-radius:50%; padding:1px 9px;}
+.svmark.shown .subj-part::before{content:"S"; position:absolute; top:-1.3em; left:50%; transform:translateX(-50%); font-size:.62em; font-weight:bold; color:var(--red); font-family:Arial, sans-serif;}
+.svmark.shown .verb-part{border-bottom:2px solid var(--red); font-weight:bold; color:var(--red);}
+.svmark.shown .verb-part::before{content:"V"; position:absolute; top:-1.3em; left:50%; transform:translateX(-50%); font-size:.62em; font-weight:bold; color:var(--red); font-family:Arial, sans-serif;}
+.given-sv .subj-part{border:2px solid var(--blue); border-radius:50%; padding:1px 9px;}
+.given-sv .subj-part::before{content:"S"; position:absolute; top:-1.3em; left:50%; transform:translateX(-50%); font-size:.62em; font-weight:bold; color:var(--blue); font-family:Arial, sans-serif;}
+.given-sv .verb-part{border-bottom:2px solid var(--blue); font-weight:bold; color:var(--blue);}
+.given-sv .verb-part::before{content:"V"; position:absolute; top:-1.3em; left:50%; transform:translateX(-50%); font-size:.62em; font-weight:bold; color:var(--blue); font-family:Arial, sans-serif;}
+
+/* ===== Rules/Examples illustration table (Sentence Structure) ===== */
+.rule-table{width:100%; border-collapse:collapse; margin:14px 0 20px; font-size:.95em;}
+.rule-table th{background:var(--navy); color:#fff; font-family:Arial, sans-serif; font-size:.78em; text-align:left; padding:7px 12px;}
+.rule-table td{border:1px solid #ccc2a3; padding:10px 14px; vertical-align:top;}
+.rule-table td.rule-cell{width:38%; background:#f6f2ea;}
+.rule-table td.ex-cell{line-height:2.6; padding-top:16px;}
+.lblwrap{position:relative; display:inline-block;}
+.lblwrap .toplabel{position:absolute; top:-1.35em; left:50%; transform:translateX(-50%); font-size:.6em; font-weight:bold; color:var(--navy); font-family:Arial, sans-serif; white-space:nowrap;}
+.hl-subj{background:#fff59d; padding:0 3px; border-radius:2px;}
+.hl-verb{background:#c8e6c9; padding:0 3px; border-radius:2px;}
+
+.incor-cor{font-family:Arial, sans-serif; font-size:.95em; margin:8px 0 8px 18px;}
+.incor-cor .lbl{font-weight:bold; letter-spacing:.5px; font-size:.78em; color:var(--blue); margin-right:8px;}
+.incor-cor .txt{font-family:Arial, Helvetica, sans-serif; font-size:1.05em;}
+
+.option-list{margin:8px 0 4px 0; list-style:none; padding:0;}
+.option-list li{margin:4px 0;}
+.option-list .oletter{font-weight:bold; margin-right:6px;}
+.correctmark{display:none; color:var(--red); font-weight:bold; margin-left:6px;}
+.correctmark.shown{display:inline;}
+
+.tip-box{background:#f0e6d2; border:1px solid var(--maroon); margin:16px 0; clear:both;}
+.tip-box .tip-head{background:var(--maroon); color:#fff; font-weight:bold; font-family:Arial, sans-serif; padding:6px 14px; font-size:.95em;}
+.tip-box .tip-body{padding:12px 16px;}
+
+.dodont{display:flex; gap:0; margin:16px 0; border:1px solid var(--navy); font-family:Arial, sans-serif; font-size:.95em; clear:both;}
+.dodont .col{flex:1; padding:12px 16px;}
+.dodont .col.bad{background:#e9e2ce;}
+.dodont .col.good{background:#dde7f2;}
+.dodont .head{background:var(--navy); color:#fff; font-weight:bold; text-align:center; padding:6px 0; margin:-12px -16px 10px;}
+.strike{text-decoration:line-through;}
+.hand{font-family:'Brush Script MT', cursive; color:var(--blue); font-style:italic;}
+
+.compqbtn-row{display:flex; justify-content:center; margin:22px 0 8px; clear:both;}
+#compqbtn{
+  font-family:Arial, sans-serif; background:var(--red); color:#fff; border:none;
+  padding:12px 26px; border-radius:22px; font-size:14px; cursor:pointer; font-weight:bold;
+  box-shadow:2px 3px 6px rgba(0,0,0,.25);
+}
+#compqbtn:hover{background:#96271b;}
+
+/* word popup trigger */
+.wterm{color:var(--purple); font-weight:bold; cursor:pointer; border-bottom:2px dotted var(--purple);}
+.wterm:hover{background:#f1e6ff;}
+
+/* modal */
+.modal-overlay{
+  display:none; position:fixed; inset:0; background:rgba(20,15,10,.55); z-index:200;
+  align-items:center; justify-content:center; padding:20px;
+}
+.modal-overlay.open{display:flex;}
+.modal-box{
+  background:#fff; max-width:640px; width:100%; max-height:82vh; overflow-y:auto;
+  border-radius:8px; padding:26px 30px; box-shadow:0 10px 40px rgba(0,0,0,.4); position:relative;
+  font-family:Arial, Helvetica, sans-serif; font-size:30px;
+}
+.modal-box h3{color:var(--maroon); margin:0 0 10px; font-size:1.3em;}
+.modal-box .close-x{
+  position:absolute; top:14px; right:18px; cursor:pointer; font-size:26px; color:#888; font-weight:bold;
+}
+.modal-box .close-x:hover{color:var(--red);}
+.word-pos{color:#666; font-style:italic; font-size:.8em; margin-bottom:10px;}
+.word-ipa{color:#555; font-size:.45em; margin-bottom:12px; font-family:Arial, sans-serif;}
+.word-ipa span.ipa-label{font-weight:bold; color:var(--purple); margin-right:4px;}
+.word-ipa span.ipa-pair{margin-right:18px;}
+.word-def{margin-bottom:14px; font-size:.85em; line-height:1.5;}
+.word-example-head{font-weight:bold; color:#8a6d2e; font-size:.5em; margin:0 0 6px;}
+.word-examples{background:#f6f2ea; border-left:3px solid var(--gold); padding:10px 16px; margin-bottom:12px;}
+.word-examples ul{margin:0; padding-left:18px;}
+.word-examples li{font-style:italic; font-size:.8em; line-height:1.5; margin-bottom:6px;}
+.word-examples li:last-child{margin-bottom:0;}
+.word-phrase{background:#eee7f7; border-left:3px solid var(--purple); padding:10px 16px; font-size:.8em; line-height:1.6;}
+.word-phrase b{color:var(--purple);}
+.word-phrase .phrase-def{display:block; margin-top:2px;}
+.word-link{position:absolute; top:16px; right:52px; font-size:29px; white-space:nowrap;}
+.word-link a{color:var(--navy); font-weight:bold; text-decoration:underline;}
+
+#wordModal .modal-box{font-size:29px; max-width:1100px;}
+#compqModal .modal-box, #vocabModal .modal-box, #lockModal .modal-box{font-size:16px;}
+
+.cq-list{padding:0; margin:0; list-style:none;}
+.cq-list li{margin:0 0 14px; padding-bottom:12px; border-bottom:1px solid #eee; opacity:.4;}
+.cq-list li.active-q{opacity:1;}
+.cq-num{font-weight:bold; color:var(--maroon); margin-right:4px;}
+.cq-ans{display:none; color:var(--red); margin-top:5px; font-size:.93em;}
+.cq-ans.show{display:block;}
+#cqAnsBtn{
+  margin-top:10px; font-family:Arial, sans-serif; background:var(--navy); color:#fff; border:none;
+  padding:8px 16px; border-radius:14px; font-size:12.5px; cursor:pointer; font-weight:bold;
+}
+
+#vocabgrid{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px;}
+#vocabgrid .vchip{
+  display:inline-block; padding:7px 14px; background:#f6f2ea; border-radius:16px; cursor:pointer;
+  font-size:14px; color:var(--purple); font-weight:bold; border:1px solid #e2d6c2;
+}
+#vocabgrid .vchip:hover{background:var(--purple); color:#fff;}
+
+@media (max-width:640px){
+  #topnav .brand{display:none;}
+  .pagephoto.right{float:none; width:70%; margin:10px auto;}
+  .photofig.right{float:none; width:70%; margin:10px auto;}
+}
+
+/* ===== Chapter 4 additions ===== */
+.sc{font-variant:small-caps;}
+.qhead{font-family:Arial, sans-serif; color:var(--maroon); margin:16px 0 10px; font-size:1.02em;}
+.subitems{margin:8px 0 0 22px;}
+.blank-ph.long{min-width:min(520px,100%);}
+.indent-ex{margin:0 0 10px 34px; font-family:Arial, Helvetica, sans-serif;}
+.photocap{text-align:center; font-style:italic; font-size:.85em; margin-top:-8px; color:#555;}
+.seealso{margin-top:6px;}
+
+/* check boxes (Questions about the Model) */
+.cbox{position:relative; display:inline-block; width:1.05em; height:1.05em; border:1.5px solid #444; margin-right:10px; vertical-align:-3px;}
+.cbox .correctmark.chk{position:absolute; left:1px; top:-.45em; margin:0; font-size:1.3em; line-height:1;}
+.cbox .correctmark.chk.shown{display:block;}
+
+/* circled answer letter / underlined phrasal verbs / underlined time expressions */
+.sentmark.circle.shown{border:2px solid var(--red); border-radius:50%; padding:0 8px; color:var(--red);}
+.sentmark.pv.shown, .sentmark.tmark.shown{
+  text-decoration:underline; text-decoration-color:var(--red); text-decoration-thickness:2px; text-underline-offset:4px;
+  color:var(--red); font-weight:bold;
+}
+.given-under{text-decoration:underline; text-decoration-color:var(--blue); text-decoration-thickness:2px; text-underline-offset:4px;}
+.svhost8{line-height:2.1;}
+
+/* phrasal verb examples (p. 72) */
+.pv-examples{margin:8px 0 14px 30px; font-family:Arial, Helvetica, sans-serif;}
+.pv-row{display:flex; gap:40px; margin:6px 0; flex-wrap:wrap;}
+.pv-row .pv-s{width:270px;}
+
+/* lettered parts (A / B) */
+.abadge{display:inline-flex; align-items:center; justify-content:center; width:1.5em; height:1.5em; border-radius:50%;
+  background:var(--maroon); color:#fff; font-size:.85em; margin-right:8px; vertical-align:1px;}
+
+/* green word boxes */
+.wordbox{display:flex; flex-wrap:wrap; gap:6px 30px; background:#dfe8c6; padding:12px 26px; font-weight:bold;
+  margin:10px 0 18px 26px; width:fit-content; max-width:calc(100% - 26px);}
+.wordbox.grid3{display:grid; grid-template-columns:repeat(3, auto); gap:6px 34px;}
+
+/* numbered sentences (Practice 2) */
+.sline{margin:0 0 14px; line-height:1.45;}
+.nslot{display:inline-block; width:56px; height:1.35em; border-bottom:1px solid #333; text-align:center;
+  margin-right:12px; vertical-align:-3px; line-height:1.3;}
+.nslot .ans-ph.shown{display:inline;}
+.blank-ph.ruledbox{
+  display:block; min-width:0; border-bottom:none; margin:6px 0 10px; height:340px; line-height:34px; vertical-align:top;
+  background:repeating-linear-gradient(to bottom, transparent 0, transparent 33px, #333 33px, #333 34px);
+}
+.blank-ph.ruledbox.hidden{display:none;}
+.ans-ph.para-ans.shown{display:block; margin:6px 0 10px; line-height:1.7;}
+
+/* yellow paragraph card (Practice 3) */
+.paragraph-card{background:#fffbd6; padding:18px 22px; margin:12px 0 18px; clear:both;}
+sup.bn{font-size:.62em; color:var(--blue); font-weight:bold; font-family:Arial, sans-serif; margin-right:2px; vertical-align:super;}
+
+/* simple sentence patterns (p. 74) */
+.pattern-rows{margin:8px 0 16px 30px; font-family:Arial, Helvetica, sans-serif;}
+.prow{display:flex; gap:30px; align-items:flex-start; margin:8px 0; flex-wrap:wrap;}
+.prow .plabel{width:230px; flex-shrink:0;}
+.prow .pex div{margin-bottom:8px;}
+
+/* Practice 4: circle verbs (V), underline subjects (S) */
+.sv4host{line-height:2.8; padding-top:.5em;}
+.given-sv4 .subj-part, .given-sv4 .verb-part,
+.sv4mark.shown .subj-part, .sv4mark.shown .verb-part{position:relative; display:inline-block; line-height:1.15; vertical-align:-2px;}
+.given-sv4 .subj-part{border-bottom:2px solid var(--blue);}
+.given-sv4 .verb-part{border:2px solid var(--blue); border-radius:50%; padding:1px 9px;}
+.sv4mark.shown .subj-part{border-bottom:2px solid var(--red);}
+.sv4mark.shown .verb-part{border:2px solid var(--red); border-radius:50%; padding:1px 9px;}
+.given-sv4 .subj-part::before, .given-sv4 .verb-part::before,
+.sv4mark.shown .subj-part::before, .sv4mark.shown .verb-part::before{
+  position:absolute; top:-1.35em; left:50%; transform:translateX(-50%); font-size:.62em; font-weight:bold;
+  font-family:Arial, sans-serif; font-style:italic;
+}
+.given-sv4 .subj-part::before{content:"S"; color:var(--blue);}
+.given-sv4 .verb-part::before{content:"V"; color:var(--blue);}
+.sv4mark.shown .subj-part::before{content:"S"; color:var(--red);}
+.sv4mark.shown .verb-part::before{content:"V"; color:var(--red);}
+
+/* adverbs of frequency table (p. 75) */
+.freq-table{border-collapse:separate; border-spacing:2px; margin:12px 0 18px 10px; font-size:.95em;}
+.freq-table th{background:var(--maroon); color:#fff; font-family:Arial, sans-serif; font-size:.8em; font-variant:small-caps;
+  padding:8px 8px; text-align:center; min-width:42px;}
+.freq-table th.q{text-align:left; min-width:210px;}
+.freq-table th.blankhead{background:transparent;}
+.freq-table td{background:#fbe9bd; text-align:center; color:var(--blue); font-weight:bold; padding:6px 4px;}
+.freq-table td.name{background:#f2c36f; text-align:left; color:var(--ink); font-weight:normal; padding:6px 10px;}
+.freq-table td.arrowcol{width:76px; vertical-align:middle; padding:0; color:var(--ink); font-weight:normal;}
+.arrowbox{display:flex; flex-direction:column; align-items:center; justify-content:space-between; height:230px; padding:6px 0;}
+.arrowbox .shaft{flex:1; width:2px; background:#222; margin:8px 0; position:relative;}
+.arrowbox .shaft::before{content:""; position:absolute; top:-1px; left:-5px; border-left:6px solid transparent; border-right:6px solid transparent; border-bottom:9px solid #222;}
+.arrowbox .shaft::after{content:""; position:absolute; bottom:-1px; left:-5px; border-left:6px solid transparent; border-right:6px solid transparent; border-top:9px solid #222;}
+
+/* rule tables with nested example grids */
+.rule-table td.ex-cell2{line-height:1.9; padding:10px 14px; background:#e9f0f8;}
+.rule-table td.rule-cell{background:#d9dce8;}
+.ex-grid{border-collapse:separate; border-spacing:3px; width:100%;}
+.ex-grid th{background:#f3c97a; color:#222; font-family:Arial, sans-serif; font-size:.8em; padding:5px 10px; text-align:left;}
+.ex-grid td{background:#dbe8f5; border:none; padding:6px 10px; vertical-align:top; line-height:1.5;}
+.ex-grid td.mid{vertical-align:middle;}
+.nl-cols{display:flex; gap:50px; flex-wrap:wrap;}
+
+/* highlights used in the rule charts */
+.hl-prep{background:#fff59d; padding:0 3px; border-radius:2px;}
+.hl-cap{background:#fff59d; padding:0 2px; border-radius:2px;}
+.hl-pv{background:#fff59d; padding:0 3px; border-radius:2px;}
+.xmark{background:#fff59d; text-decoration:line-through; padding:0 2px; border-radius:2px;}
+
+/* time-expression example labels (p. 79) */
+.prep-ex{margin:20px 0 14px 30px; font-family:Arial, Helvetica, sans-serif;}
+.prep-ex .pe{margin-bottom:26px;}
+.lblwrap2{position:relative; display:inline-block;}
+.pelabel{position:absolute; top:-1.5em; left:0; white-space:nowrap; font-size:.62em; font-weight:bold; color:var(--blue); letter-spacing:.3px;}
+
+.twocol{display:flex; gap:60px; flex-wrap:wrap; margin:6px 0 12px 26px;}
+.twocol ul{list-style:none; margin:0; padding:0;}
+.twocol li{margin-bottom:4px;}
+
+/* Practice 10: capital-letter corrections */
+.capitem{line-height:2.6; padding-top:.35em;}
+.capfix, .given-capfix{position:relative;}
+.sentmark.shown .capfix{text-decoration:line-through; text-decoration-color:var(--red); text-decoration-thickness:2px;}
+.sentmark.shown .capfix::before{content:attr(data-c); position:absolute; top:-1.2em; left:50%; transform:translateX(-50%);
+  color:var(--red); font-weight:bold; font-size:.9em; text-decoration:none; font-family:Arial, sans-serif;}
+.given-capfix{text-decoration:line-through; text-decoration-color:var(--blue); text-decoration-thickness:2px;}
+.given-capfix::before{content:attr(data-c); position:absolute; top:-1.2em; left:50%; transform:translateX(-50%);
+  color:var(--blue); font-weight:bold; font-size:.9em; text-decoration:none; font-family:Arial, sans-serif;}
+
+@media (max-width:640px){
+  .wordbox.grid3{grid-template-columns:repeat(2, auto);}
+  .prow .plabel{width:100%;}
+}
+
+/* items beside a floated photo use only the width left next to it (long blanks no longer drop below the photo) */
+.exwrap.clearfix > .qitem{display:flow-root;}
+
+/* ===== Page 78 quiz: adverbs of frequency (one sentence at a time) ===== */
+.qz-card{background:var(--paper); border:1px solid #e4dcc4; border-radius:8px; padding:20px 24px 18px; margin:10px 0 26px; box-shadow:0 2px 6px rgba(0,0,0,.08); font-family:Arial, Helvetica, sans-serif; clear:both;}
+.qz-top{display:flex; justify-content:space-between; align-items:center; font-size:13px; font-weight:bold; color:var(--navy);}
+.qz-dots{display:flex; gap:6px; margin:10px 0 18px;}
+.qz-dot{flex:1; height:8px; border-radius:4px; background:#e4dcc4;}
+.qz-dot.cur{background:var(--gold);}
+.qz-dot.ok{background:#2e8b57;}
+.qz-dot.bad{background:var(--red);}
+.qz-advrow{display:flex; align-items:center; gap:10px; margin-bottom:14px; font-size:14px; color:#555;}
+.qz-chip{display:inline-block; background:var(--purple); color:#fff; font-weight:bold; font-size:1.25em; padding:3px 16px; border-radius:16px; letter-spacing:.2px;}
+.qz-sent{font-family:Georgia, 'Times New Roman', serif; font-size:1.55em; line-height:2.1; margin:4px 0 10px; user-select:none; -webkit-user-select:none;}
+.qz-gap{display:inline-block; width:22px; height:1.5em; padding:0; margin:0; border:none; border-radius:5px; background:transparent; cursor:pointer; vertical-align:middle; position:relative; font-family:Arial, sans-serif; color:transparent; font-size:.8em; line-height:1.5em; text-align:center;}
+.qz-gap::before{content:""; position:absolute; left:50%; top:22%; bottom:22%; border-left:2px dotted #c9bc94;}
+.qz-gap:hover, .qz-gap:focus-visible{background:#f6e7b4; color:var(--maroon); outline:none;}
+.qz-gap:hover::before, .qz-gap:focus-visible::before{display:none;}
+.qz-gap:hover::after, .qz-gap:focus-visible::after{content:"+"; font-weight:bold;}
+.qz-sent.done .qz-gap{display:none;}
+.qz-ins{display:inline-block; font-weight:bold; padding:0 10px; margin:0 3px; border-radius:6px; font-style:normal;}
+.qz-ins.ok{background:#d9f0e2; color:#1e6b41; box-shadow:0 0 0 2px #2e8b57 inset;}
+.qz-ins.bad{background:#f8dcd8; color:var(--red); box-shadow:0 0 0 2px var(--red) inset; text-decoration:line-through; text-decoration-thickness:2px;}
+.qz-ins.fix{background:#d9f0e2; color:#1e6b41; box-shadow:0 0 0 2px #2e8b57 inset;}
+.qz-fix{font-family:Georgia, 'Times New Roman', serif; font-size:1.25em; line-height:1.9; margin:0 0 8px; color:#1e6b41;}
+.qz-msg{min-height:3.2em; font-size:15px; line-height:1.45; margin:6px 0 4px;}
+.qz-msg b.ok{color:#1e6b41;} .qz-msg b.bad{color:var(--red);}
+.qz-actions{display:flex; justify-content:flex-end; gap:10px; margin-top:6px;}
+.qz-btn{font-family:Arial, sans-serif; background:var(--navy); color:#fff; border:none; padding:9px 22px; border-radius:18px; font-size:14px; cursor:pointer; font-weight:bold;}
+.qz-btn:hover{background:var(--purple);}
+.qz-btn[hidden], .qz-card[hidden], .qz-start[hidden]{display:none;}
+.qz-btn2{background:#fff; color:var(--navy); border:2px solid var(--navy); padding:7px 20px;}
+.qz-btn2:hover{background:#eee9df; color:var(--navy);}
+.qz-startrow{margin:6px 0 26px;}
+.qz-start{font-family:Arial, sans-serif; background:var(--purple); color:#fff; border:none; padding:14px 34px; border-radius:28px; font-size:18px; font-weight:bold; cursor:pointer; box-shadow:0 3px 8px rgba(0,0,0,.2);}
+.qz-start:hover{background:var(--maroon);}
+.qz-x{font-family:Arial, sans-serif; background:transparent; border:1px solid #c9bc94; color:#7a6a3a; border-radius:12px; padding:2px 10px; margin-left:12px; font-size:12px; cursor:pointer; font-weight:bold;}
+.qz-x:hover{background:#f0e6d2;}
+.qz-score{text-align:center; margin:4px 0 14px;}
+.qz-score .big{font-size:3em; font-weight:bold; color:var(--maroon); line-height:1.1;}
+.qz-score .sub{font-size:15px; color:#555;}
+.qz-list{list-style:none; margin:0 0 12px; padding:0; font-size:15px;}
+.qz-list li{display:flex; gap:10px; padding:7px 4px; border-bottom:1px solid #eee3c8; align-items:baseline;}
+.qz-list .mk{flex:0 0 22px; font-weight:bold;}
+.qz-list .mk.ok{color:#2e8b57;} .qz-list .mk.bad{color:var(--red);}
+.qz-list .tx{font-family:Georgia, 'Times New Roman', serif; font-size:1.05em;}
+.qz-list .tx b{background:#f1e3ff; color:var(--purple); padding:0 5px; border-radius:4px;}
+@keyframes qz-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.qz-sent.shake{animation:qz-shake .3s;}
+@media (max-width:640px){ .qz-card{padding:16px 14px;} .qz-sent{font-size:1.3em;} }
+/* ===== Chapter 5 additions ===== */
+.pagephoto.wide{width:80%; max-width:620px;}
+.photofig.small{width:150px;}
+.wordbox.grid4{display:grid; grid-template-columns:repeat(4, auto); gap:6px 34px;}
+.compass{display:grid; grid-template-columns:1fr auto 1fr; gap:8px 18px; align-items:center; justify-items:center; margin:12px 0;}
+.compass img{width:150px;} .compass .ctop,.compass .cbot{grid-column:1 / -1;}
+.compass .cside{line-height:2.8; text-align:center;}
+.compass .blank-ph{min-width:110px;}
+.parts{display:flex; gap:12px; align-items:stretch; margin:0 0 16px;}
+.parts .plbl{width:120px; align-self:center; text-align:center; font:bold 11px Arial,sans-serif; color:var(--blue); border-right:2px solid var(--blue); padding-right:8px;}
+.parts .ptext{flex:1; margin:0;}
+.parts .prbl{width:100px; display:flex; flex-direction:column; justify-content:space-between; font:bold 11px Arial,sans-serif; color:var(--blue);}
+.ex-grid{margin:12px 0;} .ex-grid th.gtitle{background:var(--navy); color:#fff; text-align:center;}
+.matchcols{display:flex; gap:30px; flex-wrap:wrap;} .matchcols > div{flex:1; min-width:260px;}
+.matchcols .blank-ph{min-width:34px;}
+.practice-tag.tryit{background:var(--maroon);}
+.sentmark.shown .capfix::before{white-space:nowrap;}
+.blank-ph.long{vertical-align:-3px;}
+@media (max-width:640px){ .parts{flex-direction:column;} .parts .plbl,.parts .prbl{width:auto; border:none;} }
+</style>
+</head>
+<body>
+
+<div id="topnav"><span class="brand">Longman Writing 1 - Ch. 5</span><a class="navlink" href="#sec-intro">Introduction</a><a class="navlink" href="#sec-models">Looking at the Models</a><a class="navlink" href="#sec-org">Organization</a><a class="navlink" href="#sec-grammar">Grammar</a><a class="navlink" href="#sec-structure">Sentence Structure</a></div>
+<div id="pagenav"><span class="lbl">PAGE:</span><a href="#p89" data-p="p89">89</a><a href="#p90" data-p="p90">90</a><a href="#p91" data-p="p91">91</a><a href="#p92" data-p="p92">92</a><a href="#p93" data-p="p93">93</a><a href="#p94" data-p="p94">94</a><a href="#p95" data-p="p95">95</a><a href="#p96" data-p="p96">96</a><a href="#p97" data-p="p97">97</a><a href="#p98" data-p="p98">98</a><a href="#p99" data-p="p99">99</a><a href="#p100" data-p="p100">100</a><a href="#p101" data-p="p101">101</a><a href="#p102" data-p="p102">102</a></div>
+<div id="leftctrl">
+  <button id="zin">A+</button>
+  <span id="zoomlabel">100%</span>
+  <button id="zout">A−</button>
+  <button id="vocabbtn" onclick="openVocabList()" title="Vocabulary list">📖</button>
+  <div id="markctl">
+    <div class="divider"></div>
+    <button id="highlightBtn" class="mark-btn" title="Highlighter — select text to highlight it">🖊</button>
+    <button id="eraserBtn" class="mark-btn" title="Eraser — click a highlight to remove it">⌫</button>
+  </div>
+</div>
+
+
+<div id="content">
+<div id="doctitle">Longman Academic Writing 1<br>Chapter 5: Your Hometown (pp. 89–102)</div>
+
+<div id="p89" class="page-anchor"></div>
+<div id="sec-intro" class="sec-header">INTRODUCTION</div>
+<p>Your <b>hometown</b> is the place you think of as home. Maybe it is the place where you grew up. The word <i>town</i> usually means a small city, but a hometown can be of any size. In this chapter, you will write a paragraph about your hometown.</p>
+<div id="sec-models" class="sec-header">LOOKING AT THE MODELS</div>
+<p>In the writing models, two students describe their hometowns.</p>
+<p><b>Work with a partner or in a small group. Read the models. Then answer the questions.</b></p>
+<h4 class="minor-header">✏️ Writing Model 1</h4>
+<div class="model-box">
+  <div class="model-title">My Hometown</div>
+  <p>I am from Canóvanas, in the <span class="sentmark circle" data-owner="ex-p1a">northeastern</span> part of Puerto Rico, <span class="sentmark circle" data-owner="ex-p1a">east</span> of San Juan. My hometown is a small city with a big heart. There are about 30,000 people in Canóvanas. They are not rich, and their houses are small. There are many good people in my hometown. When there is a problem, they are always ready to help. My neighbors are like my family. That is the best thing about my hometown. I miss the friendly, helpful people of Canóvanas.</p>
+</div>
+<div class="exwrap" id="ex-m1">
+<h5 class="qhead">Questions about the Model</h5>
+<div class="qitem"><span class="num">1. a.</span> What is the topic of the paragraph?<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">Canóvanas, Puerto Rico, the writer’s hometown</span></div>
+<div class="qitem" style="margin-left:20px;"><span class="num">b.</span> What is the writer’s controlling idea about the topic?<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">It is a small city with a big heart.</span></div>
+<div class="qitem"><span class="num">2.</span> How many people live in Canóvanas?<br>There are about <span class="blank-ph short">&nbsp;</span><span class="ans-ph">30,000</span> people.</div>
+<div class="qitem"><span class="num">3.</span> What sentences explain why the writer says that Canóvanas has “a big heart”? Copy one of them on the line.<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">There are many good people in my hometown. / When there is a problem, they are always ready to help. / My neighbors are like my family.</span></div>
+<div class="btnrow"><button class="showbtn" data-group="p89" onclick="stepReveal(['ex-m1'], this, 'p89')">Show Answers</button></div>
+</div>
+
+<div class="page-divider"><span>PAGE 90</span></div><div id="p90" class="page-anchor"></div>
+<div class="exwrap" id="ex-m1b">
+<div class="qitem"><span class="num">4.</span> Where does the writer use the words <i>there</i> and <i>their</i>? Fill in the blanks.
+<div class="subitems">
+<div class="qitem"><span class="num">a.</span> They are not rich, and <span class="blank-ph short">&nbsp;</span><span class="ans-ph">their</span> houses are small.</div>
+<div class="qitem"><span class="num">b.</span> <span class="blank-ph short">&nbsp;</span><span class="ans-ph">There</span> are many good people in my hometown.</div>
+<div class="qitem"><span class="num">c.</span> When <span class="blank-ph short">&nbsp;</span><span class="ans-ph">there</span> is a problem, they are always ready to help.</div>
+</div></div>
+<div class="qitem"><span class="num">5.</span> What is the difference between <i>their</i> and <i>there</i>? Circle the correct word to complete each rule.
+<div class="subitems">
+<div class="qitem"><span class="num">a.</span> Use <i>(<span class="sentmark circle">their</span> / there)</i> + a noun to show possession.</div>
+<div class="qitem"><span class="num">b.</span> Use <i>(their / <span class="sentmark circle">there</span>)</i> + <i>is</i> or <i>are</i> to introduce new information.</div>
+</div></div>
+<div class="btnrow"><button class="showbtn" data-group="p90" onclick="stepReveal(['ex-m1b'], this, 'p90')">Show Answers</button></div>
+</div>
+<h4 class="minor-header">✏️ Writing Model 2</h4>
+<div class="model-box clearfix">
+  <div class="model-title">A Special City</div>
+  <div class="photofig right"><img src="media/p90_skater.jpg" alt="A speed skater"><p>A speed skater inside a skating rink</p></div>
+  <p>Almaty, my hometown, is a special city. Almaty is in Kazakhstan. Kazakhstan is in the <span class="sentmark circle" data-owner="ex-p1a">western</span> part of Asia, <span class="sentmark circle" data-owner="ex-p1a">south</span> of Russia. My hometown is in the <span class="sentmark circle" data-owner="ex-p1a">southeastern</span> part of Kazakhstan, near China. The name Almaty means “the apple place.” The first apples in the world grew in that area. My hometown was the capital of Kazakhstan for a few years, and it is still the cultural center of Kazakhstan. It has wonderful theaters and museums. Also, Almaty has the world’s largest speed-skating rink. It is in the beautiful mountains outside the city. I do not live in Almaty anymore, but it is still a special place for me.</p>
+</div>
+<div class="exwrap" id="ex-m2">
+<h5 class="qhead">Questions about the Model</h5>
+<div class="qitem"><span class="num">1. a.</span> What is the topic of the paragraph?<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">Almaty, Kazakhstan, the writer’s hometown</span></div>
+<div class="qitem" style="margin-left:20px;"><span class="num">b.</span> What is the writer’s controlling idea about the topic?<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">It is a special city.</span></div>
+<div class="qitem"><span class="num">2.</span> Where is Almaty?<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">Almaty is in Kazakhstan. (Kazakhstan is in the western part of Asia, south of Russia.) Almaty is in the southeastern part of Kazakhstan, near China.</span></div>
+<div class="btnrow"><button class="showbtn" data-group="p90" onclick="stepReveal(['ex-m2'], this, 'p90')">Show Answers</button></div>
+</div>
+
+<div class="page-divider"><span>PAGE 91</span></div><div id="p91" class="page-anchor"></div>
+<div class="exwrap" id="ex-m2b">
+<div class="qitem"><span class="num">3.</span> Why does the writer think that Almaty is special? List three reasons.<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">The first apples in the world grew around Almaty.</span><br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">Almaty was the capital of Kazakhstan.</span><br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">It is the cultural center of the country, with wonderful theaters and museums.</span></div>
+<div class="qitem"><span class="num">4.</span> What prepositions does the writer use to show <b>location</b>? Fill in the blanks.
+<div class="subitems">
+<div class="qitem"><span class="num">a.</span> My hometown is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">in</span> the southeastern part of Kazakhstan, <span class="blank-ph short">&nbsp;</span><span class="ans-ph">near</span> China.</div>
+<div class="qitem"><span class="num">b.</span> It is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">in</span> the beautiful mountains <span class="blank-ph short">&nbsp;</span><span class="ans-ph">outside</span> the city.</div>
+</div></div>
+<div class="btnrow"><button class="showbtn" data-group="p91" onclick="stepReveal(['ex-m2b'], this, 'p91')">Show Answers</button></div>
+</div>
+<h4 class="minor-header">✏️ Looking at Vocabulary: Words for Directions</h4>
+<p>The words <i>north, south, east,</i> and <i>west</i> are used to describe locations and give directions. These words can be combined, as in <i>northwest</i>, for example. Add <i>-ern</i> to any of these direction words to form an adjective, such as <i>western</i> or <i>northeastern</i>.</p>
+<div class="practice-tag">PRACTICE 1</div><span class="practice-title">Words for Directions</span>
+<div class="exwrap" id="ex-p1a">
+<p class="instr"><span class="abadge">A</span> Find five words for directions in the writing models. Circle the words.</p>
+<div class="btnrow"><button class="showbtn" data-group="p91" onclick="stepReveal(['ex-p1a'], this, 'p91')" data-all="1">Show Answers</button></div>
+</div>
+<div class="exwrap" id="ex-p1b">
+<p class="instr"><span class="abadge">B</span> Label the points on the compass with words from the box.</p>
+<div class="wordbox grid4"><span>east</span><span>northeast</span><span>south</span><span>southwest</span><span class="strike">north</span><span>northwest</span><span>southeast</span><span>west</span></div>
+<div class="compass">
+<div class="ctop"><span class="given-text">north</span></div>
+<div class="cside"><span class="blank-ph short">&nbsp;</span><span class="ans-ph">northwest</span><br><span class="blank-ph short">&nbsp;</span><span class="ans-ph">west</span><br><span class="blank-ph short">&nbsp;</span><span class="ans-ph">southwest</span></div>
+<img src="media/p91_compass.jpg" alt="Compass">
+<div class="cside"><span class="blank-ph short">&nbsp;</span><span class="ans-ph">northeast</span><br><span class="blank-ph short">&nbsp;</span><span class="ans-ph">east</span><br><span class="blank-ph short">&nbsp;</span><span class="ans-ph">southeast</span></div>
+<div class="cbot"><span class="blank-ph short">&nbsp;</span><span class="ans-ph">south</span></div>
+</div>
+<div class="btnrow"><button class="showbtn" data-group="p91" onclick="stepReveal(['ex-p1b'], this, 'p91')">Show Answers</button></div>
+</div>
+
+<div class="page-divider"><span>PAGE 92</span></div><div id="p92" class="page-anchor"></div>
+<div id="sec-org" class="sec-header">ORGANIZATION</div>
+<p>In Chapter 3, you learned about introducing a paragraph with a topic sentence. A topic sentence needs <b>support</b>. It needs information that shows why the topic sentence is true.</p>
+<div class="sub-header">SUPPORTING SENTENCES, PART 1</div>
+<p>The sentences that follow a topic sentence are called <b>supporting sentences</b>. They support the topic sentence in the same way that the legs of a table support the tabletop.</p>
+<img class="pagephoto wide" style="max-width:430px;" src="media/p92_table.jpg" alt="A table: Jack is a lucky man. Legs: He has a good job. He has a loving family. He is healthy. He has good friends.">
+<p class="photocap">The supporting sentences show us why Jack is lucky.</p>
+<p>Some paragraphs end with a <b>concluding sentence</b>. You will learn more about concluding sentences in Chapter 8.</p>
+<p>Look at the three parts of this paragraph:</p>
+<div class="parts">
+<div class="plbl">SUPPORTING SENTENCES<br>(THE BODY OF THE PARAGRAPH)</div>
+<p class="ptext">New Orleans is a great place to visit. <span class="hl-subj">The city is famous for its many good restaurants. You can eat very well there, especially if you like seafood. New Orleans is also famous for music. Every spring, there is a great music festival, but you can hear good music of many kinds all year round. The city may be most famous for its Mardi Gras celebration. Many visitors enjoy the parades and parties. Mardi Gras takes place in late winter or early spring, when the weather is usually very nice.</span> That is a popular time of the year for a visit to this wonderful city.</p>
+<div class="prbl"><span>← TOPIC SENTENCE</span><span>← CONCLUDING SENTENCE</span></div>
+</div>
+<p>The paragraph has seven supporting sentences. They support the topic sentence “New Orleans is a great place to visit.” They tell why the topic sentence is true.</p>
+
+<div class="page-divider"><span>PAGE 93</span></div><div id="p93" class="page-anchor"></div>
+<div class="practice-tag">PRACTICE 2</div><span class="practice-title">Supporting Sentences</span>
+<p class="instr">Read the paragraphs and follow the directions.</p>
+<div class="exwrap" id="ex-p2-1">
+<div class="parlabel">Paragraph 1</div>
+<div class="model-title">The Weather in My Hometown</div>
+<p><span class="sentmark tmark" data-pair="t1">Hong Kong, my hometown, is a wonderful place for many reasons, but the weather is not one of them.</span> Our best weather is in the fall, but we have a lot of air pollution. For this reason, we do not see clear blue skies very often. The winters are short but cool and damp. I feel cold all the time in the winter. In the spring, there is too much rain. In the summer, it is too hot and humid. Summer is also the season for typhoons. Typhoons are the worst part of Hong Kong’s weather. <span class="sentmark tmark">I love my hometown, but I do not love the weather there.</span></p>
+<div class="qitem"><span class="num">a.</span> Underline the topic sentence and the concluding sentence.</div>
+<div class="qitem"><span class="num">b.</span> How many supporting sentences are there? <span class="blank-ph short">&nbsp;</span><span class="ans-ph">8</span></div>
+<div class="qitem"><span class="num">c.</span> Complete this statement: The supporting sentences in this paragraph tell why<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">the writer does not like the weather in Hong Kong</span>.</div>
+<div class="btnrow"><button class="showbtn" data-group="p93" onclick="stepReveal(['ex-p2-1'], this, 'p93')">Show Answers</button></div>
+</div>
+<img class="pagephoto" src="media/p93_wave.jpg" alt="A large wave hitting buildings">
+<div class="exwrap" id="ex-p2-2">
+<div class="parlabel">Paragraph 2</div>
+<div class="model-title">The Job of a Firefighter</div>
+<p><span class="sentmark tmark">Firefighters do a very important job.</span> First of all, they put out fires in people’s homes and workplaces. They also respond to emergency calls. The calls may be about dangerous situations, such as car accidents or heart attacks. Many firefighters are EMTs (Emergency Medical Technicians). They can help people with many kinds of medical emergencies. <span class="sentmark tmark">Every community needs firefighters.</span></p>
+<div class="qitem"><span class="num">a.</span> Underline the topic sentence and the concluding sentence.</div>
+<div class="qitem"><span class="num">b.</span> How many supporting sentences are there? <span class="blank-ph short">&nbsp;</span><span class="ans-ph">5</span></div>
+<div class="qitem"><span class="num">c.</span> Complete this statement: The supporting sentences in this paragraph tell why<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">the job of a firefighter is important</span>.</div>
+<div class="btnrow"><button class="showbtn" data-group="p93" onclick="stepReveal(['ex-p2-2'], this, 'p93')">Show Answers</button></div>
+</div>
+
+<div class="page-divider"><span>PAGE 94</span></div><div id="p94" class="page-anchor"></div>
+<div class="exwrap" id="ex-p2-3">
+<div class="parlabel">Paragraph 3</div>
+<div class="photofig right small"><img src="media/p94_annoyed.jpg" alt="An annoyed roommate"></div>
+<div class="model-title">How to Annoy a Roommate</div>
+<p><span class="sentmark tmark">It is easy to annoy a roommate.</span> One way is to make a lot of noise. Do this especially when your roommate is sleeping or studying. Another way is to leave a mess on the floor. Drop your clothes and shoes everywhere. Finally, eat smelly food in the room. When you finish, put the dirty dishes on the floor, too. <span class="sentmark tmark">If you follow this advice, you will surely drive your roommate crazy.</span></p>
+<div class="qitem" style="clear:both;"><span class="num">a.</span> Underline the topic sentence and the concluding sentence.</div>
+<div class="qitem"><span class="num">b.</span> How many supporting sentences are there? <span class="blank-ph short">&nbsp;</span><span class="ans-ph">6</span></div>
+<div class="qitem"><span class="num">c.</span> Complete this statement: The supporting sentences in this paragraph show several ways to<br><span class="blank-ph long">&nbsp;</span><span class="ans-ph">annoy a roommate</span>.</div>
+<div class="btnrow"><button class="showbtn" data-group="p94" onclick="stepReveal(['ex-p2-3'], this, 'p94')">Show Answers</button></div>
+</div>
+<div id="sec-grammar" class="sec-header">GRAMMAR</div>
+<div class="sub-header"><i>A, AN,</i> AND <i>THE</i></div>
+<p>The words <i>a, an,</i> and <i>the</i> are <b>articles</b>. Articles go with nouns.</p>
+<h4 class="minor-header">Using <i>A</i> and <i>An</i></h4>
+<table class="rule-table"><tr><th>RULES</th><th>EXAMPLES</th></tr>
+<tr><td class="rule-cell">1. Use <i>a</i> and <i>an</i> with singular nouns.<br>• Use <i>a</i> before a consonant sound.<br>• Use <i>an</i> before a vowel sound.<br>Think about the first sound—not the first letter—of the noun.</td><td class="ex-cell2"><br><span class="hl-prep">a</span> <b>b</b>ridge, <span class="hl-prep">a</span> <b>h</b>ouse, <span class="hl-prep">a</span> <b>u</b>niversity<br><span class="hl-prep">an</span> <b>a</b>pple, <span class="hl-prep">an</span> h<b>o</b>ur, <span class="hl-prep">an</span> <b>u</b>mbrella</td></tr>
+<tr><td class="rule-cell">2. Do not use <i>a</i> or <i>an</i> with plural or noncount nouns.</td><td class="ex-cell2">My hometown has <span class="xmark">a</span> parks.<br>I need <span class="xmark">an</span> information.<br><button class="infobtn" onclick="openModal('ncModal')">What are noncount nouns?</button></td></tr>
+<tr><td class="rule-cell">3. Use <i>a</i> or <i>an</i> when:<br>• the noun is not specific<br><br>• the noun is first introduced</td><td class="ex-cell2"><br>I need <span class="hl-prep">a</span> pen. (Any pen—I do not care which pen.)<br>There is <span class="hl-prep">a</span> huge park in my hometown.</td></tr>
+<tr><td class="rule-cell">4. One or more adjectives can come between an article and a noun.</td><td class="ex-cell2"><b>an</b> <span class="hl-prep">interesting</span> <b>museum</b><br><b>a</b> <span class="hl-prep">new</span>, <span class="hl-prep">high-speed</span> <b>train system</b></td></tr></table>
+<button class="quizopen" data-quiz="aan">Quiz: A, An, or No Article</button>
+<p class="seealso"><i>See Appendix C2, pages 197–198, for information about singular, plural, and noncount nouns.</i></p>
+
+<div class="page-divider"><span>PAGE 95</span></div><div id="p95" class="page-anchor"></div>
+<div class="practice-tag">PRACTICE 3</div><span class="practice-title">Using <i>A, An,</i> or No Article</span>
+<div class="exwrap clearfix" id="ex-p3a">
+<p class="instr"><span class="abadge">A</span> Complete the definitions. Write <i>a</i> or <i>an</i>, or put a dash (—), meaning “no article.”</p>
+<div class="photofig right"><img src="media/p95_coaster.jpg" alt="People on a roller coaster"><p>On a roller coaster</p></div>
+<div class="qitem"><span class="num">1.</span> <span class="given-text">A</span> capital is <span class="given-text">a</span> city where a state or a country has its main government offices.</div>
+<div class="qitem"><span class="num">2.</span> <span class="given-text">—</span> museums are <span class="given-text">—</span> cultural attractions.</div>
+<div class="qitem"><span class="num">3.</span> <span class="blank-ph short">&nbsp;</span><span class="ans-ph">A</span> hotel is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> building where people pay to stay for a short time.</div>
+<div class="qitem"><span class="num">4.</span> <span class="blank-ph short">&nbsp;</span><span class="ans-ph">An</span> inn is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> small hotel.</div>
+<div class="qitem"><span class="num">5.</span> <span class="blank-ph short">&nbsp;</span><span class="ans-ph">—</span> skyscrapers are <span class="blank-ph short">&nbsp;</span><span class="ans-ph">—</span> very tall buildings.</div>
+<div class="qitem"><span class="num">6.</span> <span class="blank-ph short">&nbsp;</span><span class="ans-ph">A</span> theater is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> place to see a movie or a play.</div>
+<div class="qitem"><span class="num">7.</span> <span class="blank-ph short">&nbsp;</span><span class="ans-ph">An</span> amusement park is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> place with rides, games, and other kinds of entertainment.</div>
+<div class="qitem"><span class="num">8.</span> <span class="blank-ph short">&nbsp;</span><span class="ans-ph">A</span> roller coaster is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> ride at <span class="blank-ph short">&nbsp;</span><span class="ans-ph">an</span> amusement park.</div>
+<div class="btnrow"><button class="showbtn" data-group="p95" onclick="stepReveal(['ex-p3a'], this, 'p95')">Show Answers</button></div>
+</div>
+<div class="exwrap" id="ex-p3b">
+<p class="instr"><span class="abadge">B</span> Work alone or with a partner. Write sentences that describe the places and things in parentheses. Use the words from the box. Use <i>a</i> or <i>an</i> as needed. Add more information if you wish.</p>
+<div class="wordbox"><span>building</span><span>city</span><span>country</span><span>island</span><span>language</span></div>
+<p>(Barcelona) <span class="given-text">Barcelona is a city.</span> OR <span class="given-text">Barcelona is a famous city on the coast of Spain.</span></p>
+<div class="qitem"><span class="num">1.</span> (Rio de Janeiro) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Rio de Janeiro is a city (in Brazil).</span></div>
+<div class="qitem"><span class="num">2.</span> (Indonesia) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Indonesia is a country (in Asia).</span></div>
+<div class="qitem"><span class="num">3.</span> (the Taj Mahal) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">The Taj Mahal is a building (in India).</span></div>
+<div class="qitem"><span class="num">4.</span> (English) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">English is a language.</span></div>
+<div class="qitem"><span class="num">5.</span> (Aruba) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Aruba is an island (in the Caribbean Sea, near Venezuela).</span></div>
+<div class="qitem"><span class="num">6.</span> (the Eiffel Tower) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">The Eiffel Tower is a building (in Paris).</span></div>
+<div class="qitem"><span class="num">7.</span> (Japanese) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Japanese is a language.</span></div>
+<div class="qitem"><span class="num">8.</span> (Montreal) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Montreal is a city (in Canada).</span></div>
+<div class="qitem"><span class="num">9.</span> (the Maldives) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">The Maldives are islands (in the Indian Ocean).</span></div>
+<div class="qitem"><span class="num">10.</span> (Egypt) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Egypt is a country (in the north of Africa).</span></div>
+<div class="btnrow"><button class="showbtn" data-group="p95" onclick="stepReveal(['ex-p3b'], this, 'p95')">Show Model Answers</button></div>
+</div>
+
+<div class="page-divider"><span>PAGE 96</span></div><div id="p96" class="page-anchor"></div>
+<h4 class="minor-header">Using <i>The</i></h4>
+<table class="rule-table"><tr><th>RULES</th><th>EXAMPLES</th></tr>
+<tr><td class="rule-cell">1. The article <i>the</i> can be used with singular, plural, or noncount nouns.</td><td class="ex-cell2">Singular: <span class="hl-prep">the</span> sun<br>Plural: <span class="hl-prep">the</span> stars<br>Noncount: <span class="hl-prep">the</span> weather</td></tr>
+<tr><td class="rule-cell">2. Use <i>the</i> when the noun means a specific person, place, thing, or idea.</td><td class="ex-cell2">Specific: London is <span class="hl-prep">the</span> <b>capital of England</b>.<br>Not specific: London is <span class="hl-prep">a</span> <b>city</b>.</td></tr>
+<tr><td class="rule-cell">3. Use <i>the</i> when you repeat a noun already introduced.</td><td class="ex-cell2">There is <span class="hl-prep">a</span> <b>stadium</b> in my hometown. I watch soccer matches at <span class="hl-prep">the</span> <b>stadium</b>.</td></tr></table>
+<button class="quizopen" data-quiz="the">Quiz: A, An, or The</button>
+<div class="practice-tag">PRACTICE 4</div><span class="practice-title">Using <i>A, An,</i> or <i>The</i></span>
+<p class="instr">Complete the sentences. Write <i>a, an,</i> or <i>the</i>.</p>
+<div class="exwrap" id="ex-p4-1"><div class="qitem svhost"><span class="num">1.</span> In my hometown, there is <sup class="bn">a</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> small college and <sup class="bn">b</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> large university. <sup class="bn">c</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">The</span> college has about 1,200 students. <sup class="bn">d</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">The</span> university has about 35,000.</div><div class="btnrow"><button class="showbtn" data-group="p96" onclick="stepReveal(['ex-p4-1'], this, 'p96')">Show Answers</button></div></div>
+<div class="exwrap" id="ex-p4-2"><div class="qitem svhost"><span class="num">2.</span> <sup class="bn">a</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">An</span> aquarium is <sup class="bn">b</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> building where people can see fish and other sea animals. My hometown has <sup class="bn">c</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> new aquarium. <sup class="bn">d</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">The</span> aquarium in my hometown is <sup class="bn">e</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">an</span> interesting place to visit.</div><div class="btnrow"><button class="showbtn" data-group="p96" onclick="stepReveal(['ex-p4-2'], this, 'p96')">Show Answers</button></div></div>
+<div class="exwrap" id="ex-p4-3"><div class="qitem svhost"><span class="num">3.</span> They are building <sup class="bn">a</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">an</span> airport near my city. There is already <sup class="bn">b</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">an</span> airport there, but it is small. <sup class="bn">c</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">The</span> new airport will be big.</div><div class="btnrow"><button class="showbtn" data-group="p96" onclick="stepReveal(['ex-p4-3'], this, 'p96')">Show Answers</button></div></div>
+<div class="exwrap" id="ex-p4-4"><div class="qitem svhost"><span class="num">4.</span> I am from Jakarta. It is <sup class="bn">a</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">the</span> capital of Indonesia. It is on <sup class="bn">b</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">the</span> northwest coast of Java. Java is <sup class="bn">c</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">an</span> island.</div><div class="btnrow"><button class="showbtn" data-group="p96" onclick="stepReveal(['ex-p4-4'], this, 'p96')">Show Answers</button></div></div>
+
+<div class="page-divider"><span>PAGE 97</span></div><div id="p97" class="page-anchor"></div>
+<div class="sub-header"><i>THERE IS</i> AND <i>THERE ARE</i></div>
+<p>Sentences with <i>there is</i> and <i>there are</i> often introduce new information.</p>
+<div class="indent-ex"><span class="hl-prep">There is</span> <span class="lblwrap2"><span class="pelabel">NEW INFORMATION</span><b>no school on Friday!</b></span></div>
+<p>In addition, sentences with <i>there is</i> and <i>there are</i> often:</p>
+<p style="margin-left:24px;">• tell the time of something</p>
+<div class="indent-ex"><span class="hl-prep">There is</span> a train <b>at 7:30 <span class="sc">a.m.</span></b></div>
+<p style="margin-left:24px;">• tell where someone or something is</p>
+<div class="indent-ex"><span class="hl-prep">There are</span> good restaurants <b>in my hometown</b>.</div>
+<table class="ex-grid"><tr><th colspan="4" class="gtitle">STATEMENTS WITH <i>THERE IS</i> AND <i>THERE ARE</i></th></tr>
+<tr><th><i>There</i></th><th><i>Is</i></th><th>Singular Noun/ Noncount Noun</th><th></th></tr>
+<tr><td class="mid" rowspan="2">There</td><td class="mid" rowspan="2">is</td><td>a lake</td><td>in my hometown.</td></tr><tr><td>music</td><td>on the radio.</td></tr>
+<tr><th><i>There</i></th><th><i>Are</i></th><th>Plural Noun</th><th></th></tr>
+<tr><td class="mid" rowspan="2">There</td><td class="mid" rowspan="2">are</td><td>four people</td><td>in my family.</td></tr><tr><td>many things</td><td>to see and do.</td></tr></table>
+<p class="seealso"><i>See Appendix C2, pages 197–198, for information about singular, plural, and noncount nouns.</i></p>
+<table class="rule-table"><tr><th>RULES</th><th>EXAMPLES</th></tr>
+<tr><td class="rule-cell">1. Use <i>there is/are</i> + <i>no</i> + noun to form a negative statement.</td><td class="ex-cell2"><span class="hl-prep">There is</span> <b>no</b> stadium in my city.<br><span class="hl-prep">There are</span> <b>no</b> tall buildings in my hometown.<br><span class="hl-prep">There is</span> <b>no</b> snow in the winter.</td></tr>
+<tr><td class="rule-cell">2. Do not confuse <i>there are</i> with <i>they are</i>.<br>• Use <i>there are</i> to introduce new information.<br>• Use <i>they</i> instead of repeating a noun.</td><td class="ex-cell2" style="line-height:2.6;"><span class="hl-prep">There are</span> two rivers in my city.<br><span class="given-capfix" data-c="They">The two rivers</span> are the Danube and the Sava.</td></tr>
+<tr><td class="rule-cell">3. Do not confuse <i>there</i> with <i>their</i>.<br>• Use <i>there</i> + <i>is</i> or <i>are</i>.<br>• Use <i>their</i> + a noun. <i>Their</i> shows possession.</td><td class="ex-cell2"><span class="hl-prep">There</span> <b>are</b> two girls in the group.<br><span class="hl-prep">Their</span> <b>names</b> are Isabel and Pilar.</td></tr></table>
+
+<button class="quizopen" data-quiz="there">Quiz: There Is or There Are</button>
+<div class="page-divider"><span>PAGE 98</span></div><div id="p98" class="page-anchor"></div>
+<div class="practice-tag">PRACTICE 5</div><span class="practice-title"><i>There Is</i> or <i>There Are</i></span>
+<div class="exwrap" id="ex-p5">
+<p class="instr">Complete the sentences. Write <i>there is</i> or <i>there are</i>.</p>
+<div class="paragraph-card svhost"><sup class="bn">1</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">There are</span> many shopping malls in North America, but the West Edmonton Mall in Canada is the biggest. <sup class="bn">2</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">There are</span> more than 800 stores in the mall. A visitor to the mall can shop for days. <sup class="bn">3</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">There are</span> many other things to do, too. For example, <sup class="bn">4</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">there is</span> a skating rink, <sup class="bn">5</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">there are</span> many amusement park rides, and <sup class="bn">6</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">there is</span> a theater with eight movie screens. <sup class="bn">7</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">There are</span> 20 restaurants for hungry shoppers, and <sup class="bn">8</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">there is</span> even a hotel. <sup class="bn">9</sup><span class="blank-ph short">&nbsp;</span><span class="ans-ph">There is</span> something for everyone at the West Edmonton Mall.</div>
+<div class="btnrow"><button class="showbtn" data-group="p98" onclick="stepReveal(['ex-p5'], this, 'p98')">Show Answers</button></div>
+</div>
+<div class="practice-tag">PRACTICE 6</div><span class="practice-title">Correcting Errors with <i>There, Their,</i> and <i>They</i></span>
+<p class="instr">Find nine more errors with <i>there, their,</i> and <i>they</i>. Make corrections.</p>
+<div class="exwrap" id="ex-p6-1"><div class="qitem capitem"><span class="num">1.</span> <span class="given-capfix" data-c="There">They</span> are two students from Korea in my class. <span class="sentmark"><span class="capfix" data-c="Their">There</span></span> names are Jun Seong and Min Sup. They usually sit in the first row, but <span class="sentmark"><span class="capfix" data-c="they are">their</span></span> absent today.</div><div class="btnrow"><button class="showbtn" data-group="p98" onclick="stepReveal(['ex-p6-1'], this, 'p98')">Show Corrections</button></div></div>
+<div class="exwrap" id="ex-p6-2"><div class="qitem capitem"><span class="num">2.</span> The teachers often meet on Wednesdays. <span class="sentmark"><span class="capfix" data-c="Their">There</span></span> meetings take place in the conference room. <span class="sentmark"><span class="capfix" data-c="There">Their</span></span> is a large round table in the room. <span class="sentmark"><span class="capfix" data-c="They">There</span></span> usually have <span class="sentmark"><span class="capfix" data-c="their">there</span></span> lunch during the meetings.</div><div class="btnrow"><button class="showbtn" data-group="p98" onclick="stepReveal(['ex-p6-2'], this, 'p98')">Show Corrections</button></div></div>
+<div class="exwrap" id="ex-p6-3"><div class="qitem capitem"><span class="num">3.</span> <span class="sentmark"><span class="capfix" data-c="There">They</span></span> are about 100 students in this program. <span class="sentmark"><span class="capfix" data-c="They">There</span></span> are from several different countries. <span class="sentmark"><span class="capfix" data-c="They are">Their</span></span> learning English.</div><div class="btnrow"><button class="showbtn" data-group="p98" onclick="stepReveal(['ex-p6-3'], this, 'p98')">Show Corrections</button></div></div>
+<div class="practice-tag tryit">TRY IT OUT!</div>
+<div class="exwrap" id="ex-try98">
+<p class="instr">Take a sheet of paper. Write your answers to the questions. Use <i>There is</i> or <i>There are</i>.</p>
+<p class="given-text">There are three floors in my building.</p>
+<div class="qitem"><span class="num">1.</span> How many floors are there in the building where you live?<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There are five floors in my building.</span></div>
+<div class="qitem"><span class="num">2.</span> How many pictures are there on the walls of your room?<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There are two pictures on the walls of my room.</span></div>
+<div class="qitem"><span class="num">3.</span> How many people are there in your family?<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There are four people in my family.</span></div>
+<div class="qitem"><span class="num">4.</span> How many movie theaters are there in your hometown?<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There is one movie theater in my hometown.</span></div>
+<div class="qitem"><span class="num">5.</span> How many doors are there to your classroom?<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There is one door to my classroom.</span></div>
+<div class="qitem"><span class="num">6.</span> How many students are there in your class?<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There are 18 students in my class.</span></div>
+<div class="btnrow"><button class="showbtn" data-group="p98" onclick="stepReveal(['ex-try98'], this, 'p98')">Show Model Answers</button></div>
+</div>
+
+<div class="page-divider"><span>PAGE 99</span></div><div id="p99" class="page-anchor"></div>
+<div class="sub-header">USING <span class="wterm" data-w="preposition">PREPOSITIONS</span> TO DESCRIBE <span class="wterm" data-w="location">LOCATION</span></div>
+<p>In Chapter 4, you learned about using prepositions in time expressions. Prepositions are also used to describe location—where someone or something is. These prepositions include <i>between, next to, in front of, in back of, near, in, on,</i> and <i>at</i>.</p>
+<div class="indent-ex">Costa Rica is <b>next to</b> Nicaragua.</div>
+<div class="indent-ex">Costa Rica is <b>between</b> Nicaragua and Panama.</div>
+<img class="pagephoto wide" src="media/p99_map.jpg" alt="Map of Nicaragua, Costa Rica and Panama">
+<p>Study the rules for using <i>in, on,</i> and <i>at</i> to describe location.</p>
+<table class="rule-table"><tr><th>RULES</th><th>EXAMPLES</th></tr>
+<tr><td class="rule-cell">1. Use <i>in</i> + a continent, country, state, province, or city.</td><td class="ex-cell2">Canada is <span class="hl-prep">in</span> <b>North America</b>.<br>There are ten provinces <span class="hl-prep">in</span> <b>Canada</b>.<br>The beautiful city of Vancouver is <span class="hl-prep">in</span> <b>British Columbia</b>.<br>My cousins live <span class="hl-prep">in</span> <b>Vancouver</b>.</td></tr>
+<tr><td class="rule-cell">2. Use <i>on</i> + a street (without a specific address) or a floor of a building.</td><td class="ex-cell2">Their office building is <span class="hl-prep">on</span> <b>King Street</b>.<br>We are meeting <span class="hl-prep">on</span> <b>the tenth floor</b>.</td></tr>
+<tr><td class="rule-cell">3. Use <i>at</i> + a specific address or building.</td><td class="ex-cell2">The Kelleys live <span class="hl-prep">at</span> <b>132 Maple Street</b>.<br>He works <span class="hl-prep">at</span> <b>the hospital</b>.</td></tr></table>
+
+<div class="page-divider"><span>PAGE 100</span></div><div id="p100" class="page-anchor"></div>
+<div class="practice-tag">PRACTICE 7</div><span class="practice-title"><i>In, On,</i> and <i>At</i> for Location</span>
+<div class="exwrap" id="ex-p7a">
+<p class="instr"><span class="abadge">A</span> Complete the sentences with <i>in, on,</i> or <i>at</i>.</p>
+<div class="qitem"><span class="num">1.</span> Nina lives <span class="blank-ph short">&nbsp;</span><span class="ans-ph">in</span> California.</div>
+<div class="qitem"><span class="num">2.</span> California is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">in</span> the United States.</div>
+<div class="qitem"><span class="num">3.</span> She lives <span class="blank-ph short">&nbsp;</span><span class="ans-ph">on</span> Water Street <span class="blank-ph short">&nbsp;</span><span class="ans-ph">in</span> San Francisco.</div>
+<div class="qitem"><span class="num">4.</span> Her building is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">at</span> 94 Water Street.</div>
+<div class="qitem"><span class="num">5.</span> Her apartment is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">on</span> the second floor.</div>
+<div class="qitem"><span class="num">6.</span> She works <span class="blank-ph short">&nbsp;</span><span class="ans-ph">at</span> the Orchard Hotel.</div>
+<div class="qitem"><span class="num">7.</span> The hotel is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">on</span> Bush Street.</div>
+<div class="qitem"><span class="num">8.</span> The entrance to the hotel is <span class="blank-ph short">&nbsp;</span><span class="ans-ph">at</span> 665 Bush Street.</div>
+<div class="btnrow"><button class="showbtn" data-group="p100" onclick="stepReveal(['ex-p7a'], this, 'p100')">Show Answers</button></div>
+</div>
+<div class="exwrap" id="ex-p7b">
+<p class="instr"><span class="abadge">B</span> Complete the sentences. Write about yourself.</p>
+<div class="qitem"><span class="num">1.</span> I live <b>in</b> <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Izmir</span>.</div>
+<div class="qitem"><span class="num">2.</span> My hometown is <b>in</b> <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Turkey</span>.</div>
+<div class="qitem"><span class="num">3.</span> I live <b>on</b> <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Park Street</span>.</div>
+<div class="qitem"><span class="num">4.</span> I live <b>at</b> <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">25 Park Street</span>.</div>
+<div class="btnrow"><button class="showbtn" data-group="p100" onclick="stepReveal(['ex-p7b'], this, 'p100')">Show Model Answers</button></div>
+</div>
+<div id="sec-structure" class="sec-header">SENTENCE STRUCTURE</div>
+<div class="sub-header"><span class="wterm" data-w="prepositional-phrase">PREPOSITIONAL PHRASES</span> IN SENTENCES</div>
+<p>In Chapter 4, you learned that a preposition and a noun form a prepositional phrase. A writer can put a prepositional phrase in several places in a sentence.</p>
+<table class="rule-table"><tr><th>RULES</th><th>EXAMPLES</th></tr>
+<tr><td class="rule-cell">1. A prepositional phrase can come:<br>• after the verb <i>be</i><br>• after other verbs<br>• after a noun</td><td class="ex-cell2"><br>Dakar <b>is</b> <span class="hl-prep">in Senegal</span>.<br>Miguel <b>comes</b> <span class="hl-prep">from Mexico City</span>.<br>The <b>weather</b> <span class="hl-prep">in India</span> is usually hot.</td></tr>
+<tr><td class="rule-cell">2. A prepositional phrase can also come at the beginning or end of a sentence. Put a comma after a prepositional phrase at the beginning of a sentence.</td><td class="ex-cell2">There are beautiful forests <span class="hl-prep">in my country</span>.<br><span class="hl-prep">In my country,</span> there are beautiful forests.</td></tr></table>
+
+<div class="page-divider"><span>PAGE 101</span></div><div id="p101" class="page-anchor"></div>
+<div class="practice-tag">PRACTICE 8</div><span class="practice-title">Prepositional Phrases in Sentences</span>
+<div class="exwrap" id="ex-p8">
+<p class="instr">Underline the prepositional phrases in the examples on the right. Then match the patterns and examples. Write the letters.</p>
+<div class="matchcols">
+<div><div class="parlabel">Patterns</div>
+<div class="qitem"><span class="given-text">b</span> &nbsp;<span class="num">1.</span> <i>be</i> + prepositional phrase</div>
+<div class="qitem"><span class="blank-ph short">&nbsp;</span><span class="ans-ph">c</span> <span class="num">2.</span> another verb + prepositional phrase</div>
+<div class="qitem"><span class="blank-ph short">&nbsp;</span><span class="ans-ph">d</span> <span class="num">3.</span> noun + prepositional phrase</div>
+<div class="qitem"><span class="blank-ph short">&nbsp;</span><span class="ans-ph">a</span> <span class="num">4.</span> prepositional phrase at the beginning of a sentence</div>
+<div class="qitem"><span class="blank-ph short">&nbsp;</span><span class="ans-ph">e</span> <span class="num">5.</span> prepositional phrase at the end of a sentence</div>
+</div>
+<div><div class="parlabel">Examples</div>
+<div class="qitem"><span class="num">a.</span> <span class="sentmark tmark">In the future</span>, I hope to visit the Galápagos Islands.</div>
+<div class="qitem"><span class="num">b.</span> The Galápagos Islands are <span class="given-under">in the Pacific Ocean</span>.</div>
+<div class="qitem"><span class="num">c.</span> Many visitors travel <span class="sentmark tmark">to the Galápagos</span> to see the animals there.</div>
+<div class="qitem"><span class="num">d.</span> The animals <span class="sentmark tmark">in the Galápagos</span> are very unusual.</div>
+<div class="qitem"><span class="num">e.</span> The animals are protected and safe <span class="sentmark tmark">on these islands</span>.</div>
+</div></div>
+<div class="btnrow"><button class="showbtn" data-group="p101" onclick="stepReveal(['ex-p8'], this, 'p101')">Show Answers</button></div>
+</div>
+<div class="practice-tag tryit">TRY IT OUT!</div>
+<div class="exwrap" id="ex-try101">
+<p class="instr">Work alone or with a partner. <span class="wterm" data-w="combine">Combine</span> each group of sentences into one sentence with prepositional phrases. There is more than one way to form each sentence.</p>
+<div class="qitem"><span class="num">1.</span> There are beaches. They are near my hometown. They are beautiful.<br><span class="given-text">Near my hometown, there are beautiful beaches.</span></div>
+<div class="qitem"><span class="num">2.</span> I go to the beach. I go there with my friends. I go there on weekends.<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">I go to the beach with my friends on weekends. / On weekends, I go to the beach with my friends.</span></div>
+<div class="qitem"><span class="num">3.</span> There are many hotels. They are for tourists. The hotels are in my hometown.<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There are many hotels for tourists in my hometown. / In my hometown, there are many hotels for tourists.</span></div>
+<div class="qitem"><span class="num">4.</span> Tourists come to relax. They are from other countries. They come to my hometown.<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Tourists from other countries come to my hometown to relax.</span></div>
+<div class="qitem"><span class="num">5.</span> There are good restaurants. They are on the main street. The street is in my neighborhood.<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There are good restaurants on the main street in my neighborhood. / On the main street in my neighborhood, there are good restaurants.</span></div>
+<div class="qitem"><span class="num">6.</span> There are free concerts. They are in the park. They are in the summer.<br><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">There are free concerts in the park in the summer. / In the summer, there are free concerts in the park.</span></div>
+<div class="btnrow"><button class="showbtn" data-group="p101" onclick="stepReveal(['ex-try101'], this, 'p101')">Show Model Answers</button></div>
+</div>
+
+<div class="page-divider"><span>PAGE 102</span></div><div id="p102" class="page-anchor"></div>
+<h4 class="minor-header">✏️ Applying Vocabulary: Using Words for Directions</h4>
+<p>You will need to use direction words when you write about your hometown on page 103. Review the direction words you learned on page 91. Then read about how to use direction words in sentences.</p>
+<table class="rule-table"><tr><th>RULES</th><th>EXAMPLES</th></tr>
+<tr><td class="rule-cell">1. Use <i>north/south/east/west</i> + <i>of</i> + a place.</td><td class="ex-cell2">Costa Rica is <span class="hl-prep">south</span> <b>of Nicaragua</b>.<br>Belize is <span class="hl-prep">northeast</span> <b>of Guatemala</b>.</td></tr>
+<tr><td class="rule-cell">2. Add <i>-ern</i> to a direction word to form an adjective.</td><td class="ex-cell2">My hometown is in <b>south<span class="hl-cap">ern</span></b> Japan.<br>I come from the <b>northwest<span class="hl-cap">ern</span></b> part of Morocco.</td></tr>
+<tr><td class="rule-cell">3. Use a capital letter for a direction word only when the word is a name or part of a name.</td><td class="ex-cell2">The state of <span class="hl-cap">S</span>outh Carolina is in the southeastern part of the United States.<br>The state of Oregon is in the <span class="hl-cap">N</span>orthwest.</td></tr></table>
+<div class="practice-tag">PRACTICE 9</div><span class="practice-title">Using Direction Words</span>
+<div class="exwrap" id="ex-p9">
+<p class="instr">Work alone or with a partner. Look at the map. Write one or more sentences about the location of each place in parentheses. Use direction words.</p>
+<img class="pagephoto wide" src="media/p102_map.jpg" alt="Map of Turkey">
+<div class="qitem"><span class="num">1.</span> (Turkey) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Turkey is northeast of the Mediterranean Sea. / Turkey is south of the Black Sea.<br>OR: Turkey is east of Greece.<br>OR: Turkey is north of Syria and Iraq.</span></div>
+<div class="qitem"><span class="num">2.</span> (Ankara) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Ankara is in the western part of Turkey.<br>OR: Ankara is southeast of Istanbul.<br>OR: Ankara is northwest of Adana.</span></div>
+<div class="qitem"><span class="num">3.</span> (Istanbul) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Istanbul is in the northwestern part of Turkey.<br>OR: Istanbul is northwest of Ankara.<br>OR: Istanbul is north of Bursa.</span></div>
+<div class="qitem"><span class="num">4.</span> (Antalya) <span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Antalya is in the south of Turkey. (&ldquo;In the south&rdquo; means the same as &ldquo;in the southern part.&rdquo;)<br>OR: Antalya is southwest of Ankara.<br>OR: Antalya is southeast of Izmir.</span></div>
+<div class="btnrow"><button class="showbtn" data-group="p102" onclick="stepReveal(['ex-p9'], this, 'p102')">Show Model Answers</button></div>
+</div>
+<div class="practice-tag tryit">TRY IT OUT!</div>
+<div class="exwrap" id="ex-try102">
+<p class="instr">Interview two or more of your classmates. Find out where they are from. On a sheet of paper, write sentences about these classmates. Use direction words.</p>
+<p class="given-text">Gustavo is from Recife. It is in the eastern part of Brazil. It is about 1,400 miles north of Rio de Janeiro.</p>
+<p><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Aiko is from Sapporo. It is in the northern part of Japan. It is north of Tokyo.</span></p>
+<p><span class="blank-ph">&nbsp;</span><span class="ans-ph model-style">Omar is from Alexandria. It is in northern Egypt. It is northwest of Cairo.</span></p>
+<div class="btnrow"><button class="showbtn" data-group="p102" onclick="stepReveal(['ex-try102'], this, 'p102')">Show Model Answer</button></div>
+</div>
+</div><!-- /#content -->
+<style>
+.infobtn,.quizopen{font-family:Arial,sans-serif; background:var(--purple); color:#fff; border:none; border-radius:18px; cursor:pointer; font-weight:bold;}
+.infobtn{font-size:12px; padding:6px 14px; margin-top:6px;}
+.quizopen{font-size:14px; padding:10px 24px; display:block; margin:0 auto 20px; box-shadow:0 3px 8px rgba(0,0,0,.2);}
+.infobtn:hover,.quizopen:hover{background:var(--maroon);}
+.qz-opts{display:flex; gap:10px; flex-wrap:wrap; margin:6px 0 10px;}
+.qz-opt{font-family:Arial,sans-serif; font-size:17px; font-weight:bold; min-width:90px; padding:9px 20px; border-radius:20px; border:2px solid var(--navy); background:#fff; color:var(--navy); cursor:pointer;}
+.qz-opt:hover:enabled{background:#eee9df;}
+.qz-opt:disabled{cursor:default; opacity:.45;}
+.qz-opt.ok{background:#2e8b57; border-color:#2e8b57; color:#fff; opacity:1;}
+.qz-opt.bad{background:var(--red); border-color:var(--red); color:#fff; opacity:1;}
+.qz-rule{background:#f6f2ea; border-left:4px solid var(--gold); padding:10px 14px; font-size:15px; line-height:1.5;}
+.qz-slot{display:inline-block; min-width:80px; border-bottom:2px solid #333; text-align:center; font-weight:bold; line-height:1.3;}
+.qz-slot.done{color:#1e6b41; border-color:#2e8b57;}
+#ncModal .modal-box{font-size:18px; max-width:900px;}
+.nc-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:10px; margin:10px 0 16px;}
+.nc-card{background:#f6f2ea; border-radius:10px; padding:10px; text-align:center;}
+.nc-card .pics{font-size:42px; line-height:1.3;}
+.nc-card b{display:block; color:var(--purple); font-size:.85em;}
+.nc-card span{font-size:.9em;}
+</style>
+
+<div class="modal-overlay" id="ncModal" onclick="if(event.target===this) closeModal('ncModal')">
+<div class="modal-box">
+<span class="close-x" onclick="closeModal('ncModal')">✕</span>
+<h3>Noncount (uncountable) nouns</h3>
+<p>A <b>noncount noun</b> is something we do <b>not</b> count one by one.</p>
+<p>✘ no <i>a</i> or <i>an</i> &nbsp;·&nbsp; ✘ no plural <i>-s</i> &nbsp;·&nbsp; ✔ use a singular verb: <i>The water <b>is</b> cold.</i></p>
+<div class="nc-grid">
+<div class="nc-card"><div class="pics">🍎🍎🍎</div><b>COUNT</b><span>one apple, two apples, three apples ✔</span></div>
+<div class="nc-card"><div class="pics">💧</div><b>NONCOUNT</b><span>water ✔ &nbsp; <s>a water, two waters</s> ✘</span></div>
+</div>
+<h3>Common groups</h3>
+<div class="nc-grid">
+<div class="nc-card"><div class="pics">💧🥛☕</div><b>DRINKS AND LIQUIDS</b><span>water, milk, coffee<br><i>I drink milk every day.</i></span></div>
+<div class="nc-card"><div class="pics">🍚🍞🧀</div><b>FOOD</b><span>rice, bread, cheese<br><i>We eat rice for dinner.</i></span></div>
+<div class="nc-card"><div class="pics">🧂🍬🏖️</div><b>VERY SMALL PIECES</b><span>salt, sugar, sand<br><i>There is sand in my shoe.</i></span></div>
+<div class="nc-card"><div class="pics">🌧️❄️☀️</div><b>WEATHER</b><span>rain, snow, sunshine<br><i>There is no snow today.</i></span></div>
+<div class="nc-card"><div class="pics">🛋️💵🎒</div><b>GROUPS OF THINGS</b><span>furniture, money, luggage<br><i>The furniture is new.</i></span></div>
+<div class="nc-card"><div class="pics">💡ℹ️🎵</div><b>IDEAS AND OTHER THINGS</b><span>advice, information, music<br><i>I need information.</i></span></div>
+</div>
+<h3>How to count them</h3>
+<div class="nc-grid">
+<div class="nc-card"><div class="pics">🥛</div><span><b>a glass of</b> milk</span></div>
+<div class="nc-card"><div class="pics">☕☕</div><span><b>two cups of</b> coffee</span></div>
+<div class="nc-card"><div class="pics">🍞</div><span><b>a loaf of</b> bread</span></div>
+<div class="nc-card"><div class="pics">🥄</div><span><b>a spoonful of</b> sugar</span></div>
+</div>
+<p>You can also say <b>some</b> water, <b>a little</b> salt, <b>a lot of</b> money, <b>much</b> information.</p>
+</div>
+</div>
+
+
+<!-- ============ Word Definition Modal ============ -->
+<div class="modal-overlay" id="wordModal" onclick="if(event.target===this) closeModal('wordModal')">
+  <div class="modal-box">
+    <span class="close-x" onclick="closeModal('wordModal')">✕</span>
+    <h3 id="wTitle">word</h3>
+    <div class="word-pos" id="wPos"></div>
+    <div class="word-ipa" id="wIPA" style="display:none;"></div>
+    <div class="word-def" id="wDef"></div>
+    <div class="word-example-head">Examples:</div>
+    <div class="word-examples" id="wExample"></div>
+    <div class="word-phrase" id="wPhrase" style="display:none;"></div>
+    <div class="word-link" id="wLink" style="display:none;"></div>
+  </div>
+</div>
+
+<!-- ============ Answer Lock Modal ============ -->
+<div class="modal-overlay" id="lockModal" style="z-index:300;" onclick="if(event.target===this) closeModal('lockModal')">
+  <div class="modal-box" style="max-width:460px;">
+    <span class="close-x" onclick="closeModal('lockModal')">✕</span>
+    <h3 id="lockTitle">🔒 Answers locked</h3>
+    <p style="font-size:.95em; color:#555; margin-top:0;">Enter the class code for this page to see the answers.</p>
+    <div style="display:flex; gap:8px; align-items:center;">
+      <input type="password" id="lockInput" placeholder="class code" autocomplete="off">
+      <button type="button" class="lock-go" id="lockGo">Unlock</button>
+    </div>
+    <p id="lockMsg"></p>
+  </div>
+</div>
+
+<!-- ============ Vocabulary List Modal ============ -->
+<div class="modal-overlay" id="vocabModal" onclick="if(event.target===this) closeModal('vocabModal')">
+  <div class="modal-box" style="max-width:560px;">
+    <span class="close-x" onclick="closeModal('vocabModal')">✕</span>
+    <h3>Vocabulary — Chapter 5 (pp. 89–102)</h3>
+    <p style="font-size:.85em; color:#777; margin-top:0;">Click any word to see its definition and example.</p>
+    <div id="vocabgrid"></div>
+  </div>
+</div>
+
+<script>
+/* ===== Answer lock: one passcode per page + master override =====
+   To change codes, just edit the values in PAGES below.
+   MASTER_CODE always unlocks every page at once (kept for you, the teacher). */
+const PAGES = {
+  p89: { label:'Page 89', code:'neighbor' },
+  p90: { label:'Page 90', code:'apple' },
+  p91: { label:'Page 91', code:'compass' },
+  p93: { label:'Page 93', code:'typhoon' },
+  p94: { label:'Page 94', code:'roommate' },
+  p95: { label:'Page 95', code:'coaster' },
+  p96: { label:'Page 96', code:'airport' },
+  p98: { label:'Page 98', code:'mall' },
+  p100: { label:'Page 100', code:'street' },
+  p101: { label:'Page 101', code:'beach' },
+  p102: { label:'Page 102', code:'island' }
+};
+const MASTER_CODE = 'robot234';
+const unlockedPages = new Set(); // resets every page load/reload — nothing is remembered between visits
+
+function isUnlocked(page){ return !page || unlockedPages.has(page); }
+
+function tryUnlock(page, code){
+  if(code === MASTER_CODE){
+    Object.keys(PAGES).forEach(p=>{ unlockedPages.add(p); refreshPageUI(p); });
+    return true;
+  }
+  if(PAGES[page] && code === PAGES[page].code){
+    unlockedPages.add(page);
+    refreshPageUI(page);
+    return true;
+  }
+  return false;
+}
+
+function refreshPageUI(page){
+  document.querySelectorAll('.showbtn[data-group="'+page+'"]').forEach(b=>{
+    b.classList.remove('locked');
+  });
+}
+
+/* Lock popup: opens when a locked button is clicked; on success runs the pending reveal */
+let pendingUnlock = null; // { page, onSuccess }
+function openLockModal(page, onSuccess){
+  pendingUnlock = { page: page, onSuccess: onSuccess };
+  document.getElementById('lockTitle').textContent = '🔒 ' + (PAGES[page] ? PAGES[page].label : 'Answers') + ' is locked';
+  document.getElementById('lockMsg').textContent = '';
+  const input = document.getElementById('lockInput');
+  input.value = '';
+  openModal('lockModal');
+  setTimeout(()=>input.focus(), 50);
+}
+function submitLockCode(){
+  if(!pendingUnlock) return;
+  const input = document.getElementById('lockInput');
+  const val = (input.value || '').trim();
+  if(tryUnlock(pendingUnlock.page, val)){
+    const cb = pendingUnlock.onSuccess;
+    pendingUnlock = null;
+    closeModal('lockModal');
+    if(cb) cb();
+  } else {
+    document.getElementById('lockMsg').textContent = 'Incorrect code. Try again.';
+    input.value = '';
+    input.focus();
+  }
+}
+
+/* ===== Reveal answers one at a time; last click hides all and resets ===== */
+const revealState = {};
+const keyButtons = {};
+function stepReveal(ids, btn, page){
+  if(page && !isUnlocked(page)){
+    openLockModal(page, ()=> stepReveal(ids, btn, page));
+    return;
+  }
+  const key = ids.join(',');
+  (keyButtons[key] || (keyButtons[key] = new Set())).add(btn);
+  const rawUnits = [];
+  ids.forEach(id=>{
+    const el = document.getElementById(id);
+    if(el) el.querySelectorAll('.ans-ph, .correctmark, .sentmark').forEach(u=>{
+      const ow = u.getAttribute('data-owner');
+      if(!ow || ids.includes(ow)) rawUnits.push(u);
+    });
+    // marks that belong to this exercise but sit in another part of the page (e.g. the writing models)
+    document.querySelectorAll('[data-owner="'+id+'"]').forEach(u=>{ if(!rawUnits.includes(u)) rawUnits.push(u); });
+  });
+  // group elements that share a data-pair value into one reveal step
+  const steps = [];
+  const pairIndex = {};
+  rawUnits.forEach(u=>{
+    const pair = u.getAttribute('data-pair');
+    if(pair){
+      if(pairIndex[pair] === undefined){ pairIndex[pair] = steps.length; steps.push([u]); }
+      else { steps[pairIndex[pair]].push(u); }
+    } else {
+      steps.push([u]);
+    }
+  });
+  // optional explicit ordering: elements with data-step reveal in that numeric order;
+  // steps without data-step keep their DOM position as the order value
+  const ordered = steps.map((g,i)=>{
+    const withStep = g.find(u=>u.hasAttribute('data-step'));
+    return {g, ord: withStep ? parseFloat(withStep.getAttribute('data-step')) - 1000 : i};
+  });
+  ordered.sort((a,b)=>a.ord-b.ord);
+  steps.length = 0;
+  ordered.forEach(o=>steps.push(o.g));
+  function toggleUnit(u, on){
+    u.classList.toggle('shown', on);
+    if(u.classList.contains('ans-ph')){
+      const prev = u.previousElementSibling;
+      if(prev && prev.classList.contains('blank-ph')) prev.classList.toggle('hidden', on);
+    }
+  }
+  let count = revealState[key] || 0;
+  if(btn.dataset.all && count === 0){
+    steps.forEach(group=>group.forEach(u=>toggleUnit(u, true)));
+    const firstMark = steps.length && steps[0].find(u=>u.hasAttribute('data-owner'));
+    if(firstMark) firstMark.scrollIntoView({behavior:'smooth', block:'center'});
+    revealState[key] = steps.length;
+    keyButtons[key].forEach(kb=>{ kb.textContent = 'Hide Answers'; });
+  } else if(count < steps.length){
+    steps[count].forEach(u=>toggleUnit(u, true));
+    const remote = steps[count].find(u=>u.hasAttribute('data-owner'));
+    if(remote) remote.scrollIntoView({behavior:'smooth', block:'center'});
+    count++;
+    revealState[key] = count;
+    keyButtons[key].forEach(kb=>{ kb.textContent = (count < steps.length) ? kb.dataset.label + ' (' + count + '/' + steps.length + ')' : 'Hide Answers'; });
+  } else {
+    steps.forEach(group=>group.forEach(u=>toggleUnit(u, false)));
+    revealState[key] = 0;
+    keyButtons[key].forEach(kb=>{ kb.textContent = kb.dataset.label; });
+  }
+}
+document.querySelectorAll('.showbtn').forEach(b=>{
+  b.dataset.label = b.textContent;
+  const m = (b.getAttribute('onclick')||'').match(/stepReveal\(\[(.*?)\]/);
+  if(m){ const k = m[1].replace(/['\s]/g,''); (keyButtons[k] || (keyButtons[k] = new Set())).add(b); }
+});
+
+/* ===== Modals ===== */
+function openModal(id){ document.getElementById(id).classList.add('open'); }
+function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape'){ document.querySelectorAll('.modal-overlay.open').forEach(m=>m.classList.remove('open')); }
+});
+
+/* ===== Zoom control ===== */
+const BASE_ZOOM = 1.2;
+let relScale = 1.0;
+const content = document.getElementById('content');
+function applyZoom(){
+  content.style.transform = 'scale(' + (relScale*BASE_ZOOM) + ')';
+  content.style.width = (100/(relScale*BASE_ZOOM)) + '%';
+  document.getElementById('zoomlabel').textContent = Math.round(relScale*100) + '%';
+}
+document.getElementById('zin').onclick = ()=>{ relScale = Math.min(relScale+0.1, 1.8); applyZoom(); };
+document.getElementById('zout').onclick = ()=>{ relScale = Math.max(relScale-0.1, 0.6); applyZoom(); };
+applyZoom();
+
+/* ===== Active page-nav highlighting ===== */
+const pageAnchors = ['p89','p90','p91','p92','p93','p94','p95','p96','p97','p98','p99','p100','p101','p102'].map(id=>document.getElementById(id)).filter(Boolean);
+const pagenavLinks = {};
+document.querySelectorAll('#pagenav a').forEach(a=> pagenavLinks[a.getAttribute('data-p')] = a);
+function updateActivePage(){
+  let current = pageAnchors[0];
+  const refY = 100;
+  for(const a of pageAnchors){
+    const rect = a.getBoundingClientRect();
+    if(rect.top - refY <= 0) current = a; else break;
+  }
+  Object.values(pagenavLinks).forEach(a=>a.classList.remove('active'));
+  if(current && pagenavLinks[current.id]) pagenavLinks[current.id].classList.add('active');
+}
+window.addEventListener('scroll', updateActivePage, {passive:true});
+window.addEventListener('resize', updateActivePage);
+setTimeout(updateActivePage, 300);
+
+/* ===== Word definitions: [key, match, title, pos, definition, US, UK, examples, pattern] ===== */
+const W = [
+["hometown","hometowns?","hometown","noun","Your hometown is the town or city where you grew up, or that you think of as home.","ˈhoʊm.taʊn","ˌhəʊmˈtaʊn",["My hometown is near the sea.","She visits her hometown every summer.","What is your hometown like?","He left his hometown to study.","“Your hometown is the place you think of as home.” (page 89)"]],
+["grow-up","grew up|grow up","grow up","phrasal verb","To grow up means to change from a child into an adult.","ˌɡroʊ ˈʌp","ˌɡrəʊ ˈʌp",["I grew up in a small village.","Children grow up very fast.","What do you want to be when you grow up?","She grew up with two brothers.","“Maybe it is the place where you grew up.” (page 89)"]],
+["neighbor","neighbors?","neighbor","noun","A neighbor is a person who lives near you.","ˈneɪ.bɚ","ˈneɪ.bər",["Our neighbor has a big dog.","I said hello to my neighbors.","My neighbor waters our plants when we are away.","Good neighbors help each other.","“My neighbors are like my family.” (page 89)"],"<b>next-door neighbor</b><span class=\"phrase-def\">The person who lives in the home beside yours.</span>"],
+["miss","miss","miss","verb","To miss someone or something means to feel sad because you are not with that person or thing now.","mɪs","mɪs",["I miss my family.","Do you miss your old school?","She misses her mother’s cooking.","We will miss you!","“I miss the friendly, helpful people of Canóvanas.” (page 89)"]],
+["capital","capital","capital","noun","A capital is the city where a country or state has its main government offices.","ˈkæp.ə.t̬əl","ˈkæp.ɪ.təl",["Paris is the capital of France.","What is the capital of your country?","Tokyo is a very large capital.","We visited the capital last year.","“My hometown was the capital of Kazakhstan for a few years.” (page 90)"],"<b>the capital of a country</b><span class=\"phrase-def\">The city where the government of that country works.</span>"],
+["cultural","cultural","cultural","adjective","Cultural describes things that are about art, music, theater, and the way of life of a group of people.","ˈkʌl.tʃɚ.əl","ˈkʌl.tʃər.əl",["The city has many cultural events.","Museums are cultural places.","There are cultural differences between the two countries.","We enjoyed the cultural festival.","“It is still the cultural center of Kazakhstan.” (page 90)"]],
+["rink","rink","rink","noun","A rink is a large flat area of ice, or a smooth floor, where people can skate.","rɪŋk","rɪŋk",["We went to the ice rink on Saturday.","The rink is open all winter.","He skated around the rink.","There is a new skating rink in the mall.","“Almaty has the world’s largest speed-skating rink.” (page 90)"],"<b>skating rink</b><span class=\"phrase-def\">A place where people skate.</span>"],
+["preposition","prepositions?","preposition","noun","A preposition is a small word such as in, on, at, or near that shows where or when something is.","ˌprep.əˈzɪʃ.ən","ˌprep.əˈzɪʃ.ən",["“In” is a preposition.","In “The book is on the table,” the preposition is “on.”","Use the preposition “at” with an address.","“Under” and “between” are prepositions too.","“What prepositions does the writer use to show location?” (page 91)"]],
+["location","locations?","location","noun","A location is the place where someone or something is.","loʊˈkeɪ.ʃən","ləʊˈkeɪ.ʃən",["The hotel is in a great location.","Can you show me your location on the map?","This is a good location for a shop.","The park has a quiet location.","“What prepositions does the writer use to show location?” (page 91)"]],
+["combine","[Cc]ombined?","combine","verb","To combine things means to put them together to make one thing.","kəmˈbaɪn","kəmˈbaɪn",["Combine the flour and the milk.","We can combine our ideas.","Combine the two sentences into one.","The words “north” and “west” combine to make “northwest.”","“These words can be combined, as in northwest.” (page 91)"]],
+["compass","compass","compass","noun","A compass is a tool or picture that shows the directions north, south, east, and west.","ˈkʌm.pəs","ˈkʌm.pəs",["The hikers used a compass.","The needle of a compass points north.","There is a compass on the map.","My phone has a compass.","“Label the points on the compass with words from the box.” (page 91)"]],
+["support","support","support","verb","To support an idea means to give information that shows it is true. To support an object means to hold it up.","səˈpɔːrt","səˈpɔːt",["Give two facts to support your idea.","Four legs support the table.","The examples support the topic sentence.","These walls support the roof.","“A topic sentence needs support.” (page 92)"]],
+["concluding","concluding","concluding","adjective","Concluding means last, coming at the end to finish something.","kənˈkluː.dɪŋ","kənˈkluː.dɪŋ",["The concluding sentence ends the paragraph.","She made a few concluding remarks.","The concluding part of the film was exciting.","His concluding words were “Thank you.”","“Some paragraphs end with a concluding sentence.” (page 92)"],"<b>concluding sentence</b><span class=\"phrase-def\">The last sentence of a paragraph, which finishes the idea.</span>"],
+["celebration","celebrations?","celebration","noun","A celebration is a party or special event for a happy day.","ˌsel.əˈbreɪ.ʃən","ˌsel.ɪˈbreɪ.ʃən",["We had a birthday celebration.","The New Year celebration lasted all night.","There was a big celebration in the street.","Her family planned a wedding celebration.","“The city may be most famous for its Mardi Gras celebration.” (page 92)"]],
+["parade","parades?","parade","noun","A parade is a line of people, music bands, and cars that moves through the streets on a special day.","pəˈreɪd","pəˈreɪd",["We watched the parade from the window.","The parade goes down the main street.","Children marched in the school parade.","There were music bands in the parade.","“Many visitors enjoy the parades and parties.” (page 92)"]],
+["air-pollution","air pollution","air pollution","noun","Air pollution is dirty air that can be bad for people’s health.","ˈer pəˌluː.ʃən","ˈeə pəˌluː.ʃən",["Cars cause a lot of air pollution.","Air pollution is worse in big cities.","Trees help reduce air pollution.","The air pollution made it hard to breathe.","“We have a lot of air pollution.” (page 93)"]],
+["damp","damp","damp","adjective","Damp means a little wet, often in a way that feels unpleasant.","dæmp","dæmp",["My clothes are still damp.","The room was cold and damp.","Wipe the table with a damp cloth.","The grass is damp in the morning.","“The winters are short but cool and damp.” (page 93)"]],
+["humid","humid","humid","adjective","Humid weather is warm and has a lot of water in the air.","ˈhjuː.mɪd","ˈhjuː.mɪd",["It is very humid today.","Summers here are hot and humid.","I feel tired in humid weather.","The jungle is a humid place.","“In the summer, it is too hot and humid.” (page 93)"]],
+["typhoon","[Tt]yphoons?","typhoon","noun","A typhoon is a very strong storm with wind and heavy rain that starts over the sea in Asia.","taɪˈfuːn","taɪˈfuːn",["The typhoon broke many windows.","Schools closed because of the typhoon.","A typhoon is coming this weekend.","The boats stayed at home during the typhoon.","“Summer is also the season for typhoons.” (page 93)"]],
+["put-out","put out","put out","phrasal verb","To put out a fire means to stop it from burning.","ˌpʊt ˈaʊt","ˌpʊt ˈaʊt",["They used water to put out the fire.","He put out the candle.","It took two hours to put out the fire.","Put out your campfire before you leave.","“They put out fires in people’s homes and workplaces.” (page 93)"],"<b>put out a fire</b><span class=\"phrase-def\">To make a fire stop burning.</span>"],
+["respond","respond","respond","verb","To respond means to answer, or to do something because something has happened.","rɪˈspɑːnd","rɪˈspɒnd",["Please respond to my email.","The police responded in five minutes.","She did not respond to the question.","Doctors must respond quickly.","“They also respond to emergency calls.” (page 93)"],"<b>respond to something</b><span class=\"phrase-def\">To answer or act because of something.</span>"],
+["emergency","emergency|emergencies","emergency","noun","An emergency is a sudden, dangerous situation that needs help right away.","ɪˈmɝː.dʒən.si","ɪˈmɜː.dʒən.si",["Call this number in an emergency.","The hospital has an emergency room.","There is an emergency exit at the back.","A fire is an emergency.","“They also respond to emergency calls.” (page 93)"]],
+["community","community","community","noun","A community is all the people who live in one area.","kəˈmjuː.nə.t̬i","kəˈmjuː.nə.ti",["Our community has a new library.","She helps people in her community.","The whole community came to the event.","It is a small, friendly community.","“Every community needs firefighters.” (page 93)"]],
+["annoy","[Aa]nnoy","annoy","verb","To annoy someone means to make that person a little angry.","əˈnɔɪ","əˈnɔɪ",["Loud noise annoys me.","Stop! You are annoying your sister.","It annoys him when people are late.","The fly kept annoying us.","“It is easy to annoy a roommate.” (page 94)"]],
+["roommate","[Rr]oommates?","roommate","noun","A roommate is a person who shares a room or apartment with you.","ˈruːm.meɪt","ˈruːm.meɪt",["My roommate is from Brazil.","I need a new roommate.","My roommate and I cook together.","Her roommate studies at night.","“It is easy to annoy a roommate.” (page 94)"]],
+["mess","mess","mess","noun","A mess is a dirty or untidy state, with things in the wrong places.","mes","mes",["Your room is a mess!","The children made a mess in the kitchen.","Please clean up this mess.","My desk is always a mess.","“Another way is to leave a mess on the floor.” (page 94)"],"<b>make a mess</b><span class=\"phrase-def\">To make a place dirty or untidy.</span>"],
+["drive-crazy","drive your roommate crazy","drive someone crazy","phrase","To drive someone crazy means to make that person very angry or upset.","ˌdraɪv ˈkreɪ.zi","ˌdraɪv ˈkreɪ.zi",["That song drives me crazy.","The noise is driving us crazy.","His questions drive the teacher crazy.","Waiting in traffic drives her crazy.","“You will surely drive your roommate crazy.” (page 94)"],"<b>drive someone crazy</b><span class=\"phrase-def\">To annoy someone very much.</span>"],
+["article","[Aa]rticles?","article","noun","In grammar, an article is one of the words a, an, or the.","ˈɑːr.t̬ɪ.kəl","ˈɑː.tɪ.kəl",["“The” is an article.","Put an article before the word “apple.”","“A” and “an” are articles.","This sentence needs an article.","“The words a, an, and the are articles.” (page 94)"]],
+["consonant","consonant","consonant","noun","A consonant is a speech sound or letter such as b, d, m, or t. It is not a, e, i, o, or u.","ˈkɑːn.sə.nənt","ˈkɒn.sə.nənt",["“B” is a consonant.","The word “cat” has two consonants.","“House” begins with a consonant sound.","English has many consonant sounds.","“Use a before a consonant sound.” (page 94)"]],
+["vowel","vowel","vowel","noun","A vowel is a speech sound made with an open mouth, usually written a, e, i, o, or u.","ˈvaʊ.əl","ˈvaʊ.əl",["“A” is a vowel.","“Apple” begins with a vowel sound.","The word “sea” has two vowel letters.","Children learn the vowels first.","“Use an before a vowel sound.” (page 94)"]],
+["noncount","noncount","noncount","adjective","A noncount noun is a thing you cannot count one by one, such as water, music, or information.","ˌnɑːnˈkaʊnt","ˌnɒnˈkaʊnt",["“Water” is a noncount noun.","Do not put “a” before a noncount noun.","“Rice” is noncount in English.","Noncount nouns have no plural form.","“Do not use a or an with plural or noncount nouns.” (page 94)"]],
+["specific","specific","specific","adjective","Specific means one particular person or thing, not just any one.","spəˈsɪf.ɪk","spəˈsɪf.ɪk",["Are you looking for a specific book?","We meet at a specific time.","Please give me a specific example.","Each student has a specific job.","“Use a or an when the noun is not specific.” (page 94)"]],
+["skyscraper","skyscrapers?","skyscraper","noun","A skyscraper is a very tall building.","ˈskaɪˌskreɪ.pɚ","ˈskaɪˌskreɪ.pər",["New York has many skyscrapers.","The new skyscraper has 80 floors.","We saw the city from a skyscraper.","There are no skyscrapers in my town.","“Skyscrapers are very tall buildings.” (page 95)"]],
+["inn","inn","inn","noun","An inn is a small hotel, often in the countryside.","ɪn","ɪn",["We stayed at a small inn.","The inn serves a good breakfast.","There is an old inn near the lake.","The inn has only six rooms.","“An inn is a small hotel.” (page 95)"]],
+["amusement-park","amusement park","amusement park","noun","An amusement park is a large place with rides and games where people go for fun.","əˈmjuːz.mənt ˌpɑːrk","əˈmjuːz.mənt ˌpɑːk",["We spent the day at an amusement park.","The amusement park is busy in summer.","My favorite ride at the amusement park is the big wheel.","The tickets for the amusement park are expensive.","“A roller coaster is a ride at an amusement park.” (page 95)"]],
+["stadium","stadium","stadium","noun","A stadium is a very large place with seats around a field, where people watch sports or concerts.","ˈsteɪ.di.əm","ˈsteɪ.di.əm",["The stadium holds 50,000 people.","We watched the match at the stadium.","The singer gave a concert in the stadium.","A new stadium is opening soon.","“There is a stadium in my hometown.” (page 96)"]],
+["aquarium","aquarium","aquarium","noun","An aquarium is a building where people can see fish and other sea animals.","əˈkwer.i.əm","əˈkweə.ri.əm",["The aquarium has sharks.","We took the children to the aquarium.","The aquarium opens at ten.","I saw a sea turtle at the aquarium.","“My hometown has a new aquarium.” (page 96)"]],
+["possession","possession","possession","noun","Possession means having or owning something.","pəˈzeʃ.ən","pəˈzeʃ.ən",["The word “my” shows possession.","The house is in her possession.","“Their” shows possession.","He took possession of the car.","“Use their + a noun to show possession.” (page 90)"]],
+["absent","absent","absent","adjective","Absent means not there, for example not at school or at work.","ˈæb.sənt","ˈæb.sənt",["Two students are absent today.","He was absent from work on Monday.","Why were you absent?","The teacher marked her absent.","“They usually sit in the first row, but they are absent today.” (page 98, corrected)"],"<b>absent from somewhere</b><span class=\"phrase-def\">Not in that place when expected.</span>"],
+["continent","continents?","continent","noun","A continent is one of the very large areas of land on Earth, such as Africa or Asia.","ˈkɑːn.tən.ənt","ˈkɒn.tɪ.nənt",["Africa is a continent.","There are seven continents.","Brazil is on the continent of South America.","She has traveled to every continent.","“Use in + a continent, country, state, province, or city.” (page 99)"]],
+["province","provinces?","province","noun","A province is one of the large parts of some countries, with its own local government.","ˈprɑː.vɪns","ˈprɒv.ɪns",["Ontario is a province of Canada.","My cousin lives in another province.","The province has many lakes.","Each province has its own capital.","“There are ten provinces in Canada.” (page 99)"]],
+["entrance","entrance","entrance","noun","An entrance is a door or gate where you go into a place.","ˈen.trəns","ˈen.trəns",["Meet me at the main entrance.","The entrance to the museum is on the left.","Where is the entrance?","Cars cannot park near the entrance.","“The entrance to the hotel is at 665 Bush Street.” (page 100)"],"<b>the entrance to a place</b><span class=\"phrase-def\">The way into that place.</span>"],
+["protected","protected","protected","adjective","Protected means kept safe from harm, often by a law.","prəˈtek.tɪd","prəˈtek.tɪd",["This forest is a protected area.","The birds here are protected.","Your skin is protected by the cream.","It is a protected animal, so hunting it is not allowed.","“The animals are protected and safe on these islands.” (page 101)"]],
+["medical","medical","medical","adjective","Medical describes things about doctors, medicine, and caring for sick or hurt people.","ˈmed.ɪ.kəl","ˈmed.ɪ.kəl",["She is a medical student.","He needs medical help.","The hospital has new medical machines.","Call a doctor for medical advice.","“They can help people with many kinds of medical emergencies.” (page 93)"]],
+["emt","Emergency Medical Technicians?","Emergency Medical Technician","noun","An Emergency Medical Technician (EMT) is a person trained to give first help to sick or hurt people, often before they get to a hospital.","ɪˌmɝː.dʒən.si ˌmed.ɪ.kəl tekˈnɪʃ.ən","ɪˌmɜː.dʒən.si ˌmed.ɪ.kəl tekˈnɪʃ.ən",["An Emergency Medical Technician arrived in five minutes.","My sister works as an Emergency Medical Technician.","The Emergency Medical Technician checked his heart.","Emergency Medical Technicians ride in ambulances.","“Many firefighters are EMTs (Emergency Medical Technicians).” (page 93)"],"<b>EMT</b><span class=\"phrase-def\">The short form of Emergency Medical Technician.</span>"],
+["famous-for","famous for","famous for","phrase","If a place or person is famous for something, many people know about that place or person because of it.","ˈfeɪ.məs fɔːr","ˈfeɪ.məs fɔː",["Italy is famous for its food.","The town is famous for its beaches.","She is famous for her songs.","This shop is famous for fresh bread.","“The city is famous for its many good restaurants.” (page 92)"],"<b>be famous for something</b><span class=\"phrase-def\">To be well known because of something.</span>"],
+["all-year-round","all year round","all year round","phrase","All year round means during the whole year, in every season.","ˌɔːl jɪr ˈraʊnd","ˌɔːl jɪə ˈraʊnd",["It is warm there all year round.","The park is open all year round.","We grow vegetables all year round.","Tourists visit all year round.","“You can hear good music of many kinds all year round.” (page 92)"]],
+["take-place","takes? place","take place","phrase","To take place means to happen.","ˌteɪk ˈpleɪs","ˌteɪk ˈpleɪs",["The wedding will take place in June.","The concert takes place in the park.","Where does the meeting take place?","The games take place every four years.","“Mardi Gras takes place in late winter or early spring.” (page 92)"]],
+["wonderful","wonderful","wonderful","adjective","Wonderful means very good or very nice.","ˈwʌn.dɚ.fəl","ˈwʌn.də.fəl",["We had a wonderful day.","She is a wonderful teacher.","The food was wonderful.","What a wonderful idea!","“It has wonderful theaters and museums.” (page 90)"]],
+["describe","describe","describe","verb","To describe someone or something means to say what that person or thing is like.","dɪˈskraɪb","dɪˈskraɪb",["Can you describe your house?","Describe the man you saw.","She described her trip to us.","It is hard to describe the taste.","“Two students describe their hometowns.” (page 89)"]],
+["singular","singular","singular","adjective","A singular noun means only one person or thing.","ˈsɪŋ.ɡjə.lɚ","ˈsɪŋ.ɡjə.lər",["“Book” is singular.","The singular form of “children” is “child.”","Use “is” with a singular noun.","“A car” is singular, but “cars” is not.","“Use a and an with singular nouns.” (page 94)"]],
+["plural","plural","plural","adjective","A plural noun means more than one person or thing.","ˈplʊr.əl","ˈplʊə.rəl",["“Books” is plural.","The plural form of “man” is “men.”","Use “are” with a plural noun.","Many plural nouns end in -s.","“Do not use a or an with plural or noncount nouns.” (page 94)"]],
+["attraction","attractions?","attraction","noun","An attraction is an interesting place or thing that people like to visit or see.","əˈtræk.ʃən","əˈtræk.ʃən",["The tower is a popular tourist attraction.","The city has many attractions.","The lake is the main attraction here.","What attractions can we visit?","“Museums are cultural attractions.” (page 95)"],"<b>tourist attraction</b><span class=\"phrase-def\">A place that many visitors like to see.</span>"],
+["entertainment","entertainment","entertainment","noun","Entertainment is things such as films, music, shows, and games that people enjoy for fun.","ˌen.t̬ɚˈteɪn.mənt","ˌen.təˈteɪn.mənt",["The hotel offers entertainment every night.","Television is cheap entertainment.","There is music and other entertainment at the party.","For entertainment, we play games.","“Rides, games, and other kinds of entertainment.” (page 95)"]],
+["parentheses","parentheses","parentheses","noun","Parentheses are the two curved marks ( ) used around extra words.","pəˈren.θə.siːz","pəˈren.θə.siːz",["Put the date in parentheses.","The word in parentheses is a hint.","Read the names in parentheses.","One of the two marks is called a parenthesis.","“Write sentences that describe the places and things in parentheses.” (page 95)"],"<b>in parentheses</b><span class=\"phrase-def\">Inside the marks ( ).</span>"],
+["idea","ideas?","idea","noun","An idea is a thought, plan, or opinion that you have in your mind.","aɪˈdiː.ə","aɪˈdɪə",["I have a good idea.","What is the main idea of the story?","It was her idea to go to the beach.","He has no idea where his keys are.","“What is the writer’s controlling idea about the topic?” (page 89)"]],
+["confuse","[Cc]onfuse","confuse","verb","To confuse two things means to think that one is the other.","kənˈfjuːz","kənˈfjuːz",["I often confuse the two brothers.","Do not confuse salt with sugar.","People confuse these two words.","The similar names confuse me.","“Do not confuse there with their.” (page 97)"],"<b>confuse A with B</b><span class=\"phrase-def\">To think that A is B.</span>"],
+["instead-of","instead of","instead of","phrase","Instead of means in the place of someone or something else.","ɪnˈsted əv","ɪnˈsted əv",["I drank tea instead of coffee.","We walked instead of taking the bus.","Can you go instead of me?","Use a pen instead of a pencil.","“Use they instead of repeating a noun.” (page 97)"]],
+["row","row","row","noun","A row is a line of people or things, side by side.","roʊ","rəʊ",["We sat in the front row.","There is a row of trees by the road.","Put the chairs in a row.","Our seats are in row five.","“They usually sit in the first row.” (page 98)"],"<b>in a row</b><span class=\"phrase-def\">In a line, side by side.</span>"],
+["conference-room","conference room","conference room","noun","A conference room is a room where people have meetings.","ˈkɑːn.fɚ.əns ˌruːm","ˈkɒn.fər.əns ˌruːm",["The meeting is in the conference room.","Our office has a small conference room.","Please book the conference room for Friday.","There is a long table in the conference room.","“Their meetings take place in the conference room.” (page 98, corrected)"]],
+["during","during","during","preposition","During means at some time while something is happening, or for the whole of that time.","ˈdʊr.ɪŋ","ˈdʒʊə.rɪŋ",["Please do not talk during the film.","It rained during the night.","I work during the day.","We swim a lot during the summer.","“Their lunch is during the meetings.” (from page 98)"]],
+["several","several","several","determiner","Several means more than two, but not very many.","ˈsev.ɚ.əl","ˈsev.ər.əl",["I have been there several times.","Several students are absent.","She speaks several languages.","We waited for several hours.","“They are from several different countries.” (page 98)"]],
+["program","program","program","noun","A program is a course of study, or a plan of activities.","ˈproʊ.ɡræm","ˈprəʊ.ɡræm",["She is in an English program.","The school has a summer program.","How long is the program?","He joined a training program.","“There are about 100 students in this program.” (page 98)"]],
+["floor","floors","floor","noun","A floor is one level of a building.","flɔːr","flɔː",["Our building has five floors.","I live on the second floor.","The shop is on the ground floor.","Take the elevator to the top floor.","“How many floors are there in the building where you live?” (page 98)"],"<b>on the … floor</b><span class=\"phrase-def\">At that level of a building.</span>"],
+["prepositional-phrase","prepositional phrases?","prepositional phrase","noun phrase","A prepositional phrase is a group of words that starts with a word such as in, on, or at, and ends with a noun.","ˌprep.əˈzɪʃ.ən.əl freɪz","ˌprep.əˈzɪʃ.ən.əl freɪz",["“In the park” is a prepositional phrase.","“On Monday” is a prepositional phrase.","The prepositional phrase in “He is at home” is “at home.”","Put a comma after a long prepositional phrase at the start.","“A preposition and a noun form a prepositional phrase.” (page 100)"]],
+["main-street","main street","main street","noun phrase","A main street is the most important street in a town or area, often with many shops.","ˌmeɪn ˈstriːt","ˌmeɪn ˈstriːt",["The bank is on the main street.","Our town has only one main street.","The main street is busy on Saturdays.","Walk down the main street and turn left.","“They are on the main street.” (page 101)"]]
+];
+const WORD_DEFS = {};
+const WORD_RX = {};
+W.forEach(([key,rx,title,pos,def,us,uk,examples,phrase])=>{
+  const q = title+' ('+pos+") meaning '"+def+"'. define this specific meaning in simple language suitable for A2 level. make it brief and to the point with at least 5 examples matching this meaning";
+  WORD_DEFS[key] = {title,pos,def,ipaUS:'/'+us+'/',ipaUK:'/'+uk+'/',examples,phrase,link:'https://www.google.com/search?q='+encodeURIComponent(q)+'&newwindow=1'};
+  WORD_RX[key] = new RegExp('(^|[^A-Za-zÀ-ÿ-])('+rx+')(?![A-Za-zÀ-ÿ])');
+});
+
+/* Make the first occurrence of each word clickable: once in the main text, and once inside each hidden answer. */
+(function wrapWords(){
+  const skip = '.photofig,.sec-header,.sub-header,.model-title,.practice-title,.practice-tag,.minor-header,#doctitle,button,.wordbox,.wterm,th,sup';
+  const walker = document.createTreeWalker(document.getElementById('content'), NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while(walker.nextNode()) nodes.push(walker.currentNode);
+  const done = new Map();
+  nodes.forEach(node=>{
+    const host = node.parentElement;
+    if(host.closest(skip)) return;
+    const scope = host.closest('.ans-ph') || 'main';
+    if(!done.has(scope)) done.set(scope, new Set());
+    const used = done.get(scope);
+    let rest = node;
+    while(rest){
+      let best = null;
+      for(const key in WORD_RX){
+        if(used.has(key)) continue;
+        const m = WORD_RX[key].exec(rest.nodeValue);
+        if(m && (!best || m.index + m[1].length < best.at)) best = {key, at:m.index + m[1].length, len:m[2].length};
+      }
+      if(!best) break;
+      const word = rest.splitText(best.at);
+      rest = word.splitText(best.len);
+      const span = document.createElement('span');
+      span.className = 'wterm';
+      span.dataset.w = best.key;
+      word.parentNode.replaceChild(span, word);
+      span.appendChild(word);
+      used.add(best.key);
+    }
+  });
+})();
+
+function showWordDef(key){
+  const d = WORD_DEFS[key];
+  if(!d) return;
+  document.getElementById('wTitle').textContent = d.title;
+  document.getElementById('wPos').textContent = d.pos || '';
+  const ipa = document.getElementById('wIPA');
+  if(d.ipaUS || d.ipaUK){
+    let ipaHtml = '';
+    if(d.ipaUS) ipaHtml += '<span class="ipa-pair"><span class="ipa-label">US</span>'+d.ipaUS+'</span>';
+    if(d.ipaUK) ipaHtml += '<span class="ipa-pair"><span class="ipa-label">UK</span>'+d.ipaUK+'</span>';
+    ipa.innerHTML = ipaHtml;
+    ipa.style.display='block';
+  } else { ipa.style.display='none'; }
+  document.getElementById('wDef').textContent = d.def || '';
+  const ex = document.getElementById('wExample');
+  if(d.examples && d.examples.length){
+    ex.innerHTML = '<ul>' + d.examples.map(s=>'<li>'+s+'</li>').join('') + '</ul>';
+    ex.style.display='block';
+  } else { ex.style.display='none'; }
+  const ph = document.getElementById('wPhrase');
+  if(d.phrase){ ph.innerHTML = d.phrase; ph.style.display='block'; } else { ph.style.display='none'; }
+  const lk = document.getElementById('wLink');
+  if(d.link){ lk.innerHTML = '<a href="'+d.link+'" target="_blank" rel="noopener">Look up definition ↗</a>'; lk.style.display='block'; } else { lk.style.display='none'; }
+  openModal('wordModal');
+}
+document.querySelectorAll('.wterm').forEach(el=>{
+  el.addEventListener('click', ()=> showWordDef(el.getAttribute('data-w')) );
+});
+
+/* ===== Vocabulary list modal ===== */
+function openVocabList(){
+  const grid = document.getElementById('vocabgrid');
+  grid.innerHTML = '';
+  Object.keys(WORD_DEFS).forEach(key=>{
+    const chip = document.createElement('span');
+    chip.className = 'vchip';
+    chip.textContent = WORD_DEFS[key].title;
+    chip.addEventListener('click', ()=>{ closeModal('vocabModal'); showWordDef(key); });
+    grid.appendChild(chip);
+  });
+  openModal('vocabModal');
+}
+
+/* ===== Highlighter / Eraser ===== */
+let highlightMode = false;
+let eraseMode = false;
+const highlightBtn = document.getElementById('highlightBtn');
+const eraserBtn = document.getElementById('eraserBtn');
+
+function setHighlightMode(on){
+  highlightMode = on;
+  if(on) eraseMode = false;
+  highlightBtn.classList.toggle('active', highlightMode);
+  eraserBtn.classList.toggle('active', eraseMode);
+  document.body.classList.toggle('highlight-mode', highlightMode);
+  document.body.classList.toggle('erase-mode', eraseMode);
+}
+function setEraseMode(on){
+  eraseMode = on;
+  if(on) highlightMode = false;
+  eraserBtn.classList.toggle('active', eraseMode);
+  highlightBtn.classList.toggle('active', highlightMode);
+  document.body.classList.toggle('erase-mode', eraseMode);
+  document.body.classList.toggle('highlight-mode', highlightMode);
+}
+highlightBtn.addEventListener('click', ()=> setHighlightMode(!highlightMode));
+eraserBtn.addEventListener('click', ()=> setEraseMode(!eraseMode));
+
+function wrapRangeInHighlight(range){
+  const mark = document.createElement('mark');
+  mark.className = 'user-highlight';
+  try{
+    range.surroundContents(mark);
+  }catch(e){
+    const contents = range.extractContents();
+    mark.appendChild(contents);
+    range.insertNode(mark);
+  }
+}
+
+document.addEventListener('mouseup', ()=>{
+  if(!highlightMode) return;
+  const sel = window.getSelection();
+  if(!sel || sel.rangeCount === 0 || sel.isCollapsed) return;
+  const anchorEl = sel.anchorNode && sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement;
+  if(anchorEl && (anchorEl.closest('#topnav') || anchorEl.closest('#pagenav') || anchorEl.closest('#leftctrl') || anchorEl.closest('.modal-overlay'))) return;
+  const range = sel.getRangeAt(0);
+  if(range.collapsed) return;
+  wrapRangeInHighlight(range);
+  sel.removeAllRanges();
+});
+
+document.addEventListener('click', (e)=>{
+  if(!eraseMode) return;
+  const mark = e.target.closest('mark.user-highlight');
+  if(!mark) return;
+  const parent = mark.parentNode;
+  while(mark.firstChild) parent.insertBefore(mark.firstChild, mark);
+  parent.removeChild(mark);
+  parent.normalize();
+});
+
+/* ===== Answer lock wiring ===== */
+document.getElementById('lockGo').addEventListener('click', submitLockCode);
+document.getElementById('lockInput').addEventListener('keydown', e=>{ if(e.key === 'Enter') submitLockCode(); });
+
+/* mark every locked showbtn on load so students see the 🔒 before clicking */
+document.querySelectorAll('.showbtn[data-group]').forEach(b=>{
+  if(!isUnlocked(b.getAttribute('data-group'))) b.classList.add('locked');
+});
+</script>
+<script>
+/* ===== Grammar quizzes: 30 items each, 10 random ones per round (at least one per rule) ===== */
+(function(){
+const AAN = ['a','an','—'];
+const TH = ['a','an','the'];
+const IA = ['There is','There are'];
+const QUIZZES = {
+aan:{ title:'Quiz: A, An, or No Article', note:'“—” means no article.',
+rules:{
+ c:'Rule 1: Use <i>a</i> before a singular noun that begins with a consonant <b>sound</b>.',
+ v:'Rule 1: Use <i>an</i> before a singular noun that begins with a vowel <b>sound</b>.',
+ p:'Rule 2: Do not use <i>a</i> or <i>an</i> with plural or noncount nouns.',
+ n:'Rule 3: Use <i>a</i> or <i>an</i> when the noun is not specific (any one).',
+ f:'Rule 3: Use <i>a</i> or <i>an</i> when the noun is first introduced.',
+ j:'Rule 4: An adjective can come between the article and the noun. The first sound after the article decides: <i>a</i> or <i>an</i>.'},
+items:[
+ ['We walk over ___ bridge to get to school.',AAN,'a','c'],
+ ['My uncle lives in ___ house near the lake.',AAN,'a','c'],
+ ['There is ___ university in my city.',AAN,'a','c','“University” begins with a “y” sound.'],
+ ['He wears ___ uniform to work.',AAN,'a','c','“Uniform” begins with a “y” sound.'],
+ ['She eats ___ banana every morning.',AAN,'a','c'],
+ ['Would you like ___ apple?',AAN,'an','v'],
+ ['The trip takes ___ hour.',AAN,'an','v','The “h” in “hour” is silent.'],
+ ['Take ___ umbrella with you.',AAN,'an','v'],
+ ['My aunt is ___ engineer.',AAN,'an','v'],
+ ['Java is ___ island.',AAN,'an','v'],
+ ['My hometown has ___ parks.',AAN,'—','p','“Parks” is plural.'],
+ ['I need ___ information about the city.',AAN,'—','p','“Information” is noncount.'],
+ ['___ museums are cultural attractions.',AAN,'—','p','“Museums” is plural.'],
+ ['We drink ___ water with our meals.',AAN,'—','p','“Water” is noncount.'],
+ ['There are ___ good restaurants on my street.',AAN,'—','p','“Restaurants” is plural.'],
+ ['She gave me ___ good advice.',AAN,'—','p','“Advice” is noncount.'],
+ ['I need ___ pen. Any pen is fine.',AAN,'a','n'],
+ ['Can you lend me ___ dictionary? Any one is OK.',AAN,'a','n'],
+ ['I am hungry. I want ___ sandwich.',AAN,'a','n'],
+ ['It is raining. I need ___ umbrella. I do not care which one.',AAN,'an','n'],
+ ['There is ___ huge park in my hometown.',AAN,'a','f'],
+ ['My town has ___ stadium. I watch soccer there.',AAN,'a','f'],
+ ['There is ___ aquarium near my home. It is new.',AAN,'an','f'],
+ ['I saw ___ old man in the park. He was feeding birds.',AAN,'an','f'],
+ ['It is ___ interesting museum.',AAN,'an','j'],
+ ['We have ___ new, high-speed train system.',AAN,'a','j'],
+ ['Almaty is ___ special city.',AAN,'a','j'],
+ ['It is ___ old building.',AAN,'an','j'],
+ ['Hong Kong is ___ wonderful place.',AAN,'a','j'],
+ ['She has ___ expensive car.',AAN,'an','j']
+]},
+the:{ title:'Quiz: A, An, or The', note:'',
+rules:{
+ s:'Rule 1: <i>The</i> can be used with singular, plural, or noncount nouns.',
+ p:'Rule 2: Use <i>the</i> when the noun means a specific person, place, thing, or idea.',
+ n:'Rule 2: When the noun is not specific, use <i>a</i> or <i>an</i> (with a singular noun).',
+ r:'Rule 3: Use <i>the</i> when you repeat a noun already introduced.'},
+items:[
+ ['___ sun is very hot today.',TH,'the','s','Singular noun.'],
+ ['Look at ___ stars tonight!',TH,'the','s','Plural noun.'],
+ ['___ weather in my hometown is humid.',TH,'the','s','Noncount noun.'],
+ ['___ moon is very bright.',TH,'the','s','Singular noun. There is only one moon that we see.'],
+ ['___ water in this lake is very cold.',TH,'the','s','Noncount noun.'],
+ ['___ people in my building are friendly.',TH,'the','s','Plural noun.'],
+ ['___ air in big cities is often dirty.',TH,'the','s','Noncount noun.'],
+ ['London is ___ capital of England.',TH,'the','p','England has one capital.'],
+ ['Ankara is ___ capital of Turkey.',TH,'the','p','Turkey has one capital.'],
+ ['Canada is ___ largest country in North America.',TH,'the','p','There is only one largest country.'],
+ ['My apartment is on ___ top floor of my building.',TH,'the','p','A building has one top floor.'],
+ ['January is ___ first month of the year.',TH,'the','p','There is only one first month.'],
+ ['Mount Everest is ___ highest mountain in the world.',TH,'the','p','There is only one highest mountain.'],
+ ['Who is ___ oldest student in this class?',TH,'the','p','There is only one oldest student.'],
+ ['London is ___ city.',TH,'a','n','London is one of many cities.'],
+ ['Java is ___ island.',TH,'an','n','Java is one of many islands.'],
+ ['My sister is ___ student.',TH,'a','n','One of many students.'],
+ ['A hotel is ___ building where people pay to stay.',TH,'a','n','Any building of this kind.'],
+ ['An aquarium is ___ interesting place to visit.',TH,'an','n','One of many interesting places.'],
+ ['Spanish is ___ language.',TH,'a','n','One of many languages.'],
+ ['My father is ___ engineer.',TH,'an','n','One of many engineers.'],
+ ['There is a stadium in my town. I watch soccer at ___ stadium.',TH,'the','r'],
+ ['My city has a new airport. ___ airport is very big.',TH,'the','r'],
+ ['There is a small college and a large university here. ___ college has 1,200 students.',TH,'the','r'],
+ ['I have a dog and a cat. ___ dog is black.',TH,'the','r'],
+ ['We stayed at an inn. ___ inn was very quiet.',TH,'the','r'],
+ ['There is a park near my house. I run in ___ park every day.',TH,'the','r'],
+ ['My town has a museum. ___ museum is free on Sundays.',TH,'the','r'],
+ ['I bought a shirt and a hat. ___ hat was cheap.',TH,'the','r'],
+ ['She lives in an apartment. ___ apartment is on the second floor.',TH,'the','r']
+]},
+there:{ title:'Quiz: There Is, There Are, They, and Their', note:'',
+rules:{
+ s:'Use <b>there is</b> + a singular noun or a noncount noun.',
+ p:'Use <b>there are</b> + a plural noun.',
+ no:'Rule 1: Use <i>there is/are</i> + <i>no</i> + noun to form a negative statement.',
+ th:'Rule 2: Do not confuse <i>there are</i> with <i>they are</i>. Use <i>there are</i> to introduce new information. Use <i>they</i> instead of repeating a noun.',
+ tr:'Rule 3: Do not confuse <i>there</i> with <i>their</i>. Use <i>there</i> + <i>is</i> or <i>are</i>. Use <i>their</i> + a noun to show possession.'},
+items:[
+ ['___ a lake in my hometown.',IA,'There is','s','“A lake” is singular.'],
+ ['___ music on the radio.',IA,'There is','s','“Music” is noncount.'],
+ ['___ a train at 7:30 a.m.',IA,'There is','s','This sentence tells the time of something.'],
+ ['___ a skating rink in the mall.',IA,'There is','s','“A skating rink” is singular.'],
+ ['___ too much rain in the spring.',IA,'There is','s','“Rain” is noncount.'],
+ ['___ an airport near my city.',IA,'There is','s','“An airport” is singular.'],
+ ['___ four people in my family.',IA,'There are','p','“Four people” is plural.'],
+ ['___ many things to see and do.',IA,'There are','p','“Many things” is plural.'],
+ ['___ good restaurants in my hometown.',IA,'There are','p','This sentence tells where something is.'],
+ ['___ 800 stores in the mall.',IA,'There are','p','“800 stores” is plural.'],
+ ['___ three floors in my building.',IA,'There are','p','“Three floors” is plural.'],
+ ['___ beautiful beaches near my town.',IA,'There are','p','“Beaches” is plural.'],
+ ['___ no stadium in my city.',IA,'There is','no','“Stadium” is singular.'],
+ ['___ no tall buildings in my hometown.',IA,'There are','no','“Buildings” is plural.'],
+ ['___ no snow in the winter.',IA,'There is','no','“Snow” is noncount.'],
+ ['___ no school on Friday!',IA,'There is','no','“School” is singular here.'],
+ ['___ no museums in my village.',IA,'There are','no','“Museums” is plural.'],
+ ['___ no information on the sign.',IA,'There is','no','“Information” is noncount.'],
+ ['There are two rivers in my city. ___ the Danube and the Sava.',['There are','They are'],'They are','th'],
+ ['___ two rivers in my city.',['There are','They are'],'There are','th'],
+ ['I have two brothers. ___ students.',['There are','They are'],'They are','th'],
+ ['___ 30 students in my class.',['There are','They are'],'There are','th'],
+ ['My neighbors are kind. ___ like my family.',['There are','They are'],'They are','th'],
+ ['___ two new hotels on my street.',['There are','They are'],'There are','th'],
+ ['___ are two girls in the group.',['There','Their'],'There','tr'],
+ ['___ names are Isabel and Pilar.',['There','Their'],'Their','tr'],
+ ['The people are not rich, and ___ houses are small.',['there','their'],'their','tr'],
+ ['___ is a large round table in the room.',['There','Their'],'There','tr'],
+ ['The teachers meet on Wednesdays. ___ meetings are long.',['There','Their'],'Their','tr'],
+ ['When ___ is a problem, my neighbors help.',['there','their'],'there','tr']
+]}
+};
+const shuffle = a=>{ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+function pick(q){
+  const all = shuffle(q.items), round = [];
+  Object.keys(q.rules).forEach(r=>round.push(all.find(it=>it[3]===r)));
+  all.forEach(it=>{ if(round.length<10 && !round.includes(it)) round.push(it); });
+  return shuffle(round);
+}
+function el(tag, cls, html){ const e=document.createElement(tag); if(cls) e.className=cls; if(html!==undefined) e.innerHTML=html; return e; }
+document.querySelectorAll('.quizopen').forEach(openBtn=>{
+  const q = QUIZZES[openBtn.dataset.quiz];
+  const card = el('div','qz-card'); card.hidden = true; openBtn.after(card);
+  let round, n, score;
+  function start(){ round=pick(q); n=0; score=0; show(); }
+  function close(){ card.hidden=true; openBtn.hidden=false; openBtn.style.display=''; }
+  function header(label){
+    const top = el('div','qz-top','<span>'+q.title+'</span>');
+    const right = el('span',null,label);
+    const x = el('button','qz-x','✕ Close'); x.onclick=close; right.appendChild(x); top.appendChild(right);
+    return top;
+  }
+  function show(){
+    const [sent, opts, ans, rule, why] = round[n];
+    card.innerHTML='';
+    card.appendChild(header('Question '+(n+1)+' of 10 · Score '+score));
+    const s = el('div','qz-sent', sent.replace('___','<span class="qz-slot">&nbsp;</span>'));
+    const row = el('div','qz-opts'), msg = el('div','qz-msg'), act = el('div','qz-actions');
+    opts.forEach(o=>{
+      const b = el('button','qz-opt',o); b.dataset.v=o;
+      b.onclick=()=>{
+        const ok = o===ans; if(ok) score++;
+        row.querySelectorAll('button').forEach(x=>{ x.disabled=true; if(x.dataset.v===ans) x.classList.add('ok'); });
+        if(!ok) b.classList.add('bad');
+        const slot=s.querySelector('.qz-slot'); slot.textContent = (sent.startsWith('___') && ans!=='—') ? ans.charAt(0).toUpperCase()+ans.slice(1) : ans; slot.classList.add('done');
+        card.querySelector('.qz-top span:last-child').firstChild.textContent='Question '+(n+1)+' of 10 · Score '+score;
+        msg.innerHTML = (ok?'<b class="ok">✓ Correct!</b>':'<b class="bad">✗ Not quite.</b> The answer is <b>'+ans+'</b>.') + '<div class="qz-rule">'+q.rules[rule]+(why?'<br>'+why:'')+'</div>';
+        const next = el('button','qz-btn', n<9?'Next →':'See my score');
+        next.onclick=()=>{ n++; n<10?show():finish(); }; act.appendChild(next);
+      };
+      row.appendChild(b);
+    });
+    card.append(s,row);
+    if(q.note) card.appendChild(el('div','qz-advrow',q.note));
+    card.append(msg,act);
+  }
+  function finish(){
+    card.innerHTML='';
+    card.appendChild(header('Finished'));
+    card.appendChild(el('div','qz-score','<div class="big">'+score+' / 10</div><div class="sub">'+(score>=8?'Great work!':'Read the rules again, then try another round.')+'</div>'));
+    const act=el('div','qz-actions'), again=el('button','qz-btn','New round');
+    again.onclick=start; act.appendChild(again); card.appendChild(act);
+  }
+  openBtn.onclick=()=>{ openBtn.style.display='none'; card.hidden=false; start(); };
+});
+window.QUIZZES = QUIZZES;
+})();
+</script>
+
+</body>
+</html>
